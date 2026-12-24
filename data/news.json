@@ -1153,5 +1153,686 @@
     "relevance": 2,
     "region": "brasil",
     "daily": "A fiscalização cobre atrasos e cancelamentos; as regras incluem alimentação após duas horas e hospedagem quando a espera exige pernoite."
+  },
+  {
+    "id": "ouro-sobe-e-estende-ganhos-em-sessao-com-liquide",
+    "title": "Ouro sobe e estende ganhos em sessão com liquidez limitada pelo feriado de Natal",
+    "summary": "O ouro avançou em uma sessão de baixa liquidez pelo feriado. Investidores acompanharam as perspectivas para os juros do Fed e a queda do petróleo.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/ouro-sobe-e-estende-ganhos-em-sessao-com-liquidez-limitada-pelo-feriado-de-natal/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T19:21:49.000Z",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "pf-diz-que-paulo-guedes-ampliou-atuacao-em-empre",
+    "title": "PF diz que Paulo Guedes ampliou atuação em empresa investigada após restrição da CVM",
+    "summary": "A Polícia Federal afirma que Paulo Guedes ampliou sua atuação na OnilX após uma restrição da CVM. O ex-ministro foi indiciado em investigação sobre oferta irregular de valores mobiliários.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/brasil/pf-diz-que-paulo-guedes-ampliou-atuacao-em-empresa-investigada-apos-restricao-da-cvm/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T19:20:12.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "petroleo-cai-com-reducao-das-tensoes-eua-ira-e-p",
+    "title": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
+    "summary": "O petróleo caiu com a redução das tensões entre Estados Unidos e Irã e o menor volume de negociações pelo feriado. Mesmo com a queda recente, o Brent caminhava para forte valorização no ano.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-24122026/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T19:17:06.000Z",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "2026-de-choques-no-mercado-deixa-wall-street-div",
+    "title": "2026 de choques no mercado deixa Wall Street dividido sobre o que esperar para 2027",
+    "summary": "As oscilações de 2026 deixaram analistas de Wall Street divididos sobre os mercados no ano seguinte. A divergência reflete a dificuldade de projetar juros, atividade econômica e o efeito dos choques recentes.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/2026-de-choques-no-mercado-deixa-wall-street-dividido-sobre-o-que-esperar-para-2027/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T19:15:00.000Z",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "cancelamentos-e-atrasos-em-guarulhos-causam-tran",
+    "title": "Cancelamentos e atrasos em Guarulhos causam transtornos para passageiros",
+    "summary": "Cancelamentos e atrasos após problemas meteorológicos provocaram filas e espera prolongada no Aeroporto de Guarulhos. Passageiros também relataram falta de informações durante a interrupção das operações.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/brasil/cancelamentos-e-atrasos-em-guarulhos-causam-transtornos-para-passageiros/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T19:15:00.000Z",
+    "relevance": 3
+  },
+  {
+    "id": "bitcoin-se-aproxima-de-us-50-mil-com-menor-preoc",
+    "title": "Bitcoin se aproxima de US$ 50 mil com menor preocupação sobre “problema quântico”",
+    "summary": "O Bitcoin se aproximou de US$ 50 mil com a diminuição das preocupações sobre riscos quânticos e a recuperação de ações ligadas à inteligência artificial.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
+    "topics": [
+      "cripto",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T19:05:29.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "trump-assina-nova-farm-bill-e-associacoes-de-mil",
+    "title": "Trump assina nova Farm Bill e associações de milho e soja dos EUA comemoram a medida",
+    "summary": "Donald Trump sancionou a nova lei agrícola dos Estados Unidos, aprovada pelo Congresso. Associações de produtores de milho e soja comemoraram a medida.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mundo/trump-assina-nova-farm-bill-e-associacoes-de-milho-e-soja-dos-eua-comemoram-a-medida/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T18:46:18.000Z",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "trump-deve-sancionar-em-breve-controles-de-expor",
+    "title": "Trump deve sancionar em breve controles de exportação de chips, diz NBC News",
+    "summary": "Trump disse à NBC que pretende sancionar a lei americana de controles à exportação de chips. As regras também podem atingir fornecedores aliados, como empresas da Holanda e do Japão.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mundo/trump-deve-sancionar-em-breve-controles-de-exportacao-de-chips-diz-nbc-news/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T18:43:21.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "china-pede-dialogo-com-eua-sobre-chips-e-confirm",
+    "title": "China pede diálogo com EUA sobre chips e confirma extensão da trégua até julho",
+    "summary": "A China pediu diálogo com os Estados Unidos sobre as restrições a chips e confirmou que a trégua comercial entre os países foi estendida até julho.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/economia/china-pede-dialogo-com-eua-sobre-chips-e-confirma-extensao-da-tregua-ate-julho/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T18:41:10.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "cancelamentos-de-voos-provocam-caos-em-guarulhos",
+    "title": "Cancelamentos de Voos Provocam Caos em Guarulhos na Véspera de Natal",
+    "summary": "Problemas causados pelo mau tempo levaram a cancelamentos de voos em Guarulhos na véspera de Natal. Passageiros relataram esperas acima de 13 horas e dificuldade para obter informações.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/cancelamentos-de-voos-provocam-caos-em-guarulhos-na-vespera-de-natal/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T18:08:14.000Z",
+    "relevance": 3
+  },
+  {
+    "id": "barcos-da-previdencia-fazem-mais-de-58-mil-atend",
+    "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+    "summary": "Os PREVBarcos fizeram mais de 58 mil atendimentos em 105 municípios em 2026. Os serviços previdenciários também movimentaram cerca de R$ 160 milhões nas localidades atendidas.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T17:28:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "csn-csna3-fecha-acordo-para-vender-siderurgica-n",
+    "title": "CSN (CSNA3) Fecha Acordo para Vender Siderúrgica na Alemanha À Espanhola Megasa",
+    "summary": "A CSN acertou a venda de sua siderúrgica na Alemanha para a espanhola Megasa por € 550 milhões. O negócio faz parte da redução de ativos da companhia e depende de aprovação regulatória.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/csn-csna3-fecha-acordo-para-vender-siderurgica-na-alemanha-a-espanhola-megasa/",
+    "topics": [
+      "acoes",
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T17:02:07.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "esculturas-de-grande-formato-vao-a-mostra-no-cj",
+    "title": "Esculturas de Grande Formato Vão À Mostra no CJ Boa Vista Village",
+    "summary": "Uma exposição de esculturas de grande formato será realizada no CJ Boa Vista Village, com curadoria de Fernanda Ingletto e participação das galerias Dan Galeria e Galápagos Art House.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-life/2026/12/esculturas-de-grande-formato-vao-a-mostra-no-cj-boa-vista-village/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T15:53:10.000Z",
+    "relevance": 1
+  },
+  {
+    "id": "ele-trocou-o-escritorio-por-loja-de-brinquedos-a",
+    "title": "Ele Trocou o Escritório por Loja de Brinquedos Antigos — e Hoje Fatura Seis Dígitos com o Que Ama",
+    "summary": "Johnpaul Ragusa deixou o escritório para abrir uma loja de brinquedos antigos e colecionáveis. O negócio virou ponto de encontro para fãs e passou a faturar seis dígitos, segundo a reportagem.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/carreira/2026/12/ele-trocou-o-escritorio-por-loja-de-brinquedos-antigos-e-hoje-fatura-seis-digitos-com-o-que-ama/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T15:44:54.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "trump-sanciona-nova-lei-agricola-dos-eua-a-prime",
+    "title": "Trump Sanciona Nova Lei Agrícola dos EUA, a Primeira desde 2018",
+    "summary": "Trump sancionou a primeira lei agrícola dos Estados Unidos desde 2018. A medida chega em um período de custos elevados para os produtores e pressão sobre a renda rural.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/trump-nova-lei-agricola-eua/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T14:49:07.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "sus-pode-ampliar-acesso-a-medicamento-de-alto-cu",
+    "title": "SUS Pode Ampliar Acesso a Medicamento de Alto Custo contra Cinco Tipos de Câncer",
+    "summary": "O SUS pode ampliar o acesso a um imunoterápico indicado contra cinco tipos de câncer. A estimativa é de cerca de 10 mil pacientes beneficiados, mas a incorporação ainda depende de análise da Conitec.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-saude/2026/12/sus-pode-ampliar-acesso-a-medicamento-de-alto-custo-contra-cinco-tipos-de-cancer/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T13:38:26.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "planalto-anuncia-camilo-santana-como-proximo-min",
+    "title": "Planalto Anuncia Camilo Santana Como Próximo Ministro da Casa Civil",
+    "summary": "O Planalto anunciou Camilo Santana para a Casa Civil. Ex-governador do Ceará, ele ganhou espaço na disputa após participar da campanha de reeleição do presidente Lula.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/planalto-anuncia-camilo-santana-como-proximo-ministro-da-casa-civil-2/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T13:14:26.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "sicoob-chega-a-11-milhoes-de-cooperados-e-mira-m",
+    "title": "Sicoob Chega a 11 Milhões de Cooperados e Mira Meio Trilhão de Reais em Ativos",
+    "summary": "O Sicoob chegou a 11 milhões de cooperados e projeta ativos próximos de R$ 500 bilhões. O presidente da instituição também prevê crédito mais difícil em 2027 e estima R$ 11 bilhões em sobras para 2026.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/sicoob-11-milhoes-cooperados-meio-trilhao-ativos/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T13:01:00.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "35-dos-brasileiros-esperam-governo-lula-4-ruim-o",
+    "title": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+    "summary": "Pesquisa Datafolha aponta que 35% dos brasileiros esperam um governo Lula 4 ruim ou péssimo. O levantamento registra o maior índice de avaliação negativa citado pela reportagem.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T13:00:34.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "como-um-frango-criado-pela-perdigao-roubou-o-lug",
+    "title": "Como um Frango Criado Pela Perdigão Roubou o Lugar do Peru no Natal Brasileiro",
+    "summary": "Lançado em 1982 para disputar espaço com a Sadia, o Chester combinou seleção genética, produção em escala e publicidade. O produto passou a ocupar lugar frequente nas ceias brasileiras.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/como-um-frango-criado-pela-perdigao-roubou-o-lugar-do-peru-no-natal-brasileiro/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T08:00:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "31-dos-brasileiros-nao-tem-reserva-financeira-ve",
+    "title": "31% dos Brasileiros Não Têm Reserva Financeira; Veja Como Se Planejar para 2027",
+    "summary": "Levantamento citado pela Forbes indica que 31% dos brasileiros não têm reserva financeira. A matéria reúne orientações para organizar o orçamento e começar uma reserva de emergência para 2027.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/reserva-financeira-como-se-planejar-para-2027/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T08:00:00.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "por-dentro-do-imovel-em-beverly-hills-que-ja-foi",
+    "title": "Por Dentro do Imóvel em Beverly Hills Que Já Foi de Taylor Swift, Vendido por R$ 39 Milhões",
+    "summary": "Um imóvel conhecido como Pillsbury Estate, em Beverly Hills, foi vendido por cerca de R$ 39 milhões. A propriedade, que já pertenceu a Taylor Swift, saiu por US$ 1 milhão abaixo do preço inicial.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/imovel-taylor-swift-beverly-hills-vendido/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T08:00:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "o-negocio-bilionario-das-musicas-de-natal-como-c",
+    "title": "O Negócio Bilionário das Músicas de Natal: Como Clássicos Antigos Ainda Faturam Milhões Todo Dezembro",
+    "summary": "Canções natalinas antigas voltam a gerar receita em dezembro por meio de reproduções, publicidade e contratos. A reportagem acompanha como o consumo sazonal mantém esses catálogos rentáveis.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/musicas-de-natal-classicos-dominam-rankings-dezembro/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T08:00:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "cafe-colombiano-esta-pronto-para-atender-as-nova",
+    "title": "Café Colombiano Está Pronto para Atender Às Novas Exigências Ambientais da União Europeia",
+    "summary": "Cafeicultores colombianos adotaram ferramentas de rastreabilidade e monitoramento por satélite para atender às exigências ambientais da União Europeia. O setor busca manter as exportações sem repassar os custos de adaptação.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/cafe-colombiano-esta-pronto-para-atender-as-novas-exigencias-ambientais-da-uniao-europeia/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T07:50:00.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "trabuco-anuncia-felipe-salto-para-o-tesouro-e-sa",
+    "title": "Trabuco Anuncia Felipe Salto para o Tesouro e Samuel Pessôa Como Secretário de Política Econômica",
+    "summary": "Luiz Carlos Trabuco anunciou nomes para a equipe econômica da Fazenda. Felipe Salto deve assumir o Tesouro e Samuel Pessôa, a Secretaria de Política Econômica.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/trabuco-anuncia-felipe-salto-para-o-tesouro-e-samuel-pessoa-como-secretario-de-politica-economica/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T21:23:29.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "tesla-entrega-primeiro-cybercab-vendido-a-client",
+    "title": "Tesla Entrega Primeiro Cybercab Vendido a Cliente Particular nos EUA",
+    "summary": "A Tesla entregou o primeiro Cybercab a um cliente particular nos Estados Unidos. O veículo, sem volante e pedais, custa US$ 29.990 e só pode rodar em áreas autorizadas enquanto reguladores avaliam sua segurança.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/tesla-entrega-primeiro-cybercab-vendido-a-cliente-particular-nos-eua/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T19:58:17.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "trabuco-anuncia-equipe-economica-do-ministerio-d",
+    "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+    "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou integrantes da equipe econômica. Entre os nomes estão George Santoro na Secretaria Executiva, Felipe Salto no Tesouro e Samuel Pessôa na Política Econômica.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T18:22:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "carga-de-energia-no-brasil-deve-crescer-8-1-em-j",
+    "title": "Carga de Energia no Brasil Deve Crescer 8,1% em Janeiro sob Efeito do El Niño, Prevê ONS",
+    "summary": "O Operador Nacional do Sistema prevê alta de 8,1% na carga de energia do Brasil em janeiro. A projeção considera a atuação do El Niño durante o verão e o começo do outono.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/carga-de-energia-no-brasil-deve-crescer-81-em-janeiro-sob-efeito-do-el-nino-preve-ons/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T18:20:12.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "rui-costa-e-confirmado-como-ministro-de-minas-e",
+    "title": "Rui Costa É Confirmado Como Ministro de Minas e Energia",
+    "summary": "Rui Costa foi confirmado como ministro de Minas e Energia. Ele chefiou a Casa Civil até abril, quando deixou o cargo para disputar uma vaga no Senado pela Bahia.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/rui-costa-e-confirmado-como-ministro-de-minas-e-energia/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T18:12:30.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "familia-real-dos-emirados-arabes-unidos-doa-part",
+    "title": "Família Real dos Emirados Árabes Unidos Doa Participação em Empreendimento Cripto de Trump para Caridade após Desvalorização de 74%",
+    "summary": "Integrantes da família real dos Emirados Árabes Unidos doarão a participação em um empreendimento cripto ligado a Donald Trump a quatro instituições americanas. O ativo perdeu 74% de valor e enfrenta uma ação judicial em Washington.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/emirados-doacao-cripto-trump-caridade/",
+    "topics": [
+      "cripto",
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T17:56:12.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "como-larry-ellison-cofundador-da-oracle-perdeu-8",
+    "title": "Como Larry Ellison, Cofundador da Oracle, Perdeu 86 Bilhões de Dólares em 2026",
+    "summary": "Larry Ellison encerrou 2026 com patrimônio US$ 86 bilhões menor, após mudanças no valor de seus ativos. O cofundador da Oracle também foi chamado a prestar esclarecimentos ao Congresso americano.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/como-larry-ellison-cofundador-da-oracle-perdeu-86-bilhoes-de-dolares-em-2026/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T17:49:11.000Z",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "como-a-relacao-entre-elon-musk-e-jensen-huang-re",
+    "title": "Como a Relação entre Elon Musk e Jensen Huang Rendeu Descontos e Prioridade À SpaceX em Compra de R$ 1,4 Trilhão em Chips Nvidia",
+    "summary": "A relação entre Elon Musk e Jensen Huang teria ajudado a SpaceX a obter descontos, prioridade na entrega de chips da Nvidia e apoio técnico. A reportagem estima a compra em R$ 1,4 trilhão.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/spacex-compra-chips-nvidia/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T17:40:06.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "paulo-guedes-e-indiciado-pela-pf-por-suspeita-de",
+    "title": "Paulo Guedes É Indiciado Pela PF por Suspeita de Crime Financeiro Ligado a Esquema de Pirâmide",
+    "summary": "A Polícia Federal indiciou Paulo Guedes por suspeita de crime financeiro ligado à OnilX. A investigação afirma que o economista tinha relação mais próxima com a empresa do que se estimava inicialmente.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/paulo-guedes-indiciado-pf-onil-piramide/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T16:39:36.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "o-que-esperar-da-inflacao-em-2027",
+    "title": "O Que Esperar da Inflação em 2027?",
+    "summary": "Economistas avaliam os fatores que podem pressionar a inflação brasileira em 2027, após a aceleração do IPCA-15 em dezembro. A reportagem discute perspectivas para os preços no próximo ano.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/o-que-esperar-da-inflacao-em-2027/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T15:48:41.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "crescimento-do-pib-dos-eua-no-terceiro-trimestre",
+    "title": "Crescimento do PIB dos Eua no Terceiro Trimestre É Confirmado em 4,3%",
+    "summary": "O PIB dos Estados Unidos cresceu 4,3% no terceiro trimestre, o ritmo mais forte em três anos. Economistas esperam moderação nos gastos dos consumidores e no impulso da inteligência artificial.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/pib-estados-unidos-terceiro-trimestre/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T14:44:06.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-sa",
+    "title": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+    "summary": "Cerca de 240 mil trabalhadores ainda não sacaram o abono salarial de 2026, informou o Ministério do Trabalho. O pagamento pode ser retirado na Caixa ou no Banco do Brasil.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T14:40:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "falha-na-neon-expoe-dados-de-mais-de-471-mil-cha",
+    "title": "Falha na Neon Expõe Dados de Mais de 471 Mil Chaves Pix",
+    "summary": "Uma falha na Neon expôs dados associados a mais de 471 mil chaves Pix, incluindo CPF, nome e número da conta. O incidente ocorreu entre agosto e novembro; a fintech disse não ter identificado vazamento dos dados.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/falha-neon-expoe-dados-471-mil-chaves-pix/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T13:43:28.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "santander-lanca-oferta-de-troca-de-acoes-e-units",
+    "title": "Santander Lança Oferta de Troca de Ações e Units do Santander Brasil, com Leilão em Janeiro",
+    "summary": "O Santander lançou uma oferta de troca de ações e units do Santander Brasil voltada a acionistas minoritários, que representam cerca de 10% do capital. O leilão está previsto para janeiro.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/santander-lanca-oferta-de-troca-de-acoes-e-units-do-santander-brasil-com-leilao-em-janeiro/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T13:30:29.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "china-pondera-restricoes-mais-amplas-a-exportaca",
+    "title": "China Pondera Restrições Mais Amplas À Exportação de Terras Raras, Dizem Fontes",
+    "summary": "A China avalia ampliar restrições à exportação de terras raras, segundo fontes ouvidas pela reportagem. A medida poderia responder aos controles americanos sobre tecnologia e chips.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/china-pondera-restricoes-mais-amplas-a-exportacao-de-terras-raras-dizem-fontes/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T13:25:27.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "previa-da-inflacao-acelera-para-0-67-em-dezembro",
+    "title": "Prévia da Inflação Acelera para 0,67% em Dezembro e Fecha 2026 com Variação Acumulada de 5,08%",
+    "summary": "O IPCA-15 subiu 0,67% em dezembro e acumulou alta de 5,08% em 2026. Alimentos, passagens aéreas e energia elétrica aparecem entre os itens que mais pressionaram os preços.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/previa-da-inflacao-acelera-para-067-em-dezembro-e-fecha-2026-em-508/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T12:40:42.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "pre-mercado-os-ultimos-numeros-da-inflacao-de-20",
+    "title": "Pré-mercado: os Últimos Números da Inflação de 2026 no Brasil e nos EUA",
+    "summary": "O pré-mercado reúne os dados mais recentes de inflação no Brasil e nos Estados Unidos e outros indicadores previstos para 23 de dezembro, que poderiam influenciar os preços dos ativos.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/pre-mercado-os-ultimos-numeros-da-inflacao-de-2026-no-brasil-e-nos-eua/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T11:50:02.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "bc-tem-nova-pagina-de-cotacao-de-moedas",
+    "title": "BC tem nova página de cotação de moedas",
+    "summary": "O Banco Central lançou uma nova página para consultar cotações de moedas. O recurso reúne informações cambiais em um endereço dedicado no site da instituição.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21370/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-22T17:37:37.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "banco-central-e-appa-firmam-parceria-para-implan",
+    "title": "Banco Central e APPA firmam parceria para implantação do novo Museu de Valores",
+    "summary": "O Banco Central e a APPA firmaram parceria para implantar um novo Museu de Valores. O projeto reúne as duas instituições em uma iniciativa ligada à história da moeda e do sistema financeiro.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21368/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-18T19:39:02.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "banco-central-divulga-pagina-com-informacoes-sob",
+    "title": "Banco Central divulga página com informações sobre instituições que operam no mercado de ativos virtuais",
+    "summary": "O Banco Central publicou uma página com informações sobre instituições que atuam no mercado de ativos virtuais. O material ajuda o público a consultar quem opera nesse segmento.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21358/noticia",
+    "topics": [
+      "cripto",
+      "economia"
+    ],
+    "publishedAt": "2026-12-11T16:19:01.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "forum-pix-projeta-avancos-para-2027",
+    "title": "Fórum Pix projeta avanços para 2027",
+    "summary": "O Fórum Pix discutiu medidas e prioridades previstas para 2027. A pauta trata dos próximos passos para o sistema de pagamentos instantâneos.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21337/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-11-26T20:45:55.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "bancos-centrais-de-paises-de-lingua-portuguesa-c",
+    "title": "Bancos centrais de países de língua portuguesa criam rede permanente de cooperação",
+    "summary": "Bancos centrais de países de língua portuguesa criaram uma rede permanente de cooperação para trocar informações e aproximar suas instituições.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21328/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-11-24T14:06:14.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "aprender-valor-amplia-conteudo-e-passa-a-oferece",
+    "title": "Aprender Valor amplia conteúdo e passa a oferecer educação previdenciária nas escolas",
+    "summary": "O programa Aprender Valor ampliou o material disponível e passou a oferecer educação previdenciária nas escolas.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21327/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-11-23T13:59:14.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "pix-celebra-6-anos-como-motor-de-inclusao-e-efic",
+    "title": "Pix celebra 6 anos como motor de inclusão e eficiência financeira em todo o Brasil",
+    "summary": "O Pix completou seis anos, período em que se tornou um meio de pagamento usado em todo o país. O Banco Central destaca sua presença na inclusão e na eficiência das transações.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21320/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-11-16T10:46:11.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "novas-regras-reforcam-seguranca-e-ampliam-uso-do",
+    "title": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
+    "summary": "Novas regras do Banco Central tratam da segurança e ampliam as possibilidades de uso do Open Finance por empresas.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21313/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-11-10T13:54:49.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "bc-reforca-protecao-ao-consumidor-com-novas-regr",
+    "title": "BC reforça proteção ao consumidor com novas regras para oferta e contratação de crédito",
+    "summary": "O Banco Central publicou regras para reforçar a proteção do consumidor na oferta e contratação de crédito.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21310/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-11-05T14:51:03.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "consulta-propoe-mais-transparencia-e-priorizacao",
+    "title": "Consulta propõe mais transparência e priorização do interesse do cliente na distribuição de produtos de captação",
+    "summary": "Uma consulta do Banco Central propõe mais transparência e prioridade ao interesse do cliente na distribuição de produtos de captação.",
+    "source": "Banco Central — Notícias",
+    "url": "https://www.bcb.gov.br//detalhenoticia/21308/noticia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-11-03T18:59:43.000Z",
+    "relevance": 4,
+    "region": "brasil"
   }
 ]
