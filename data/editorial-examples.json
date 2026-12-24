@@ -1,0 +1,182 @@
+[
+  {
+    "id": "exemplo-01",
+    "kind": "mercado",
+    "scenario": "fictional",
+    "structure": "Resultado do pregão",
+    "facts": "O índice Alfa fechou em alta de 1,2%. Bancos subiram; varejistas caíram.",
+    "title": "Bancos lideram alta do índice Alfa",
+    "summary": "O índice Alfa avançou 1,2% no fechamento, com ganhos das ações de bancos. As varejistas recuaram e limitaram a alta.",
+    "editorialNote": "Abrir pelo fechamento e mostrar a diferença entre setores."
+  },
+  {
+    "id": "exemplo-02",
+    "kind": "mercado",
+    "scenario": "fictional",
+    "structure": "Câmbio e contexto",
+    "facts": "O dólar terminou a R$ 5,20, queda de 0,4%. O dólar também caiu frente a outras moedas.",
+    "title": "Dólar fecha a R$ 5,20",
+    "summary": "A moeda americana caiu 0,4% no mercado à vista. O dólar também perdeu força diante de outras moedas na sessão.",
+    "editorialNote": "Evitar atribuir toda a variação a um único fator."
+  },
+  {
+    "id": "exemplo-03",
+    "kind": "mercado",
+    "scenario": "fictional",
+    "structure": "Commodities",
+    "facts": "O barril de petróleo fechou a US$ 81, alta de 2%. O relatório semanal mostrou queda dos estoques.",
+    "title": "Petróleo sobe 2% após queda dos estoques",
+    "summary": "O barril fechou a US$ 81. O avanço ocorreu depois da divulgação de um relatório que apontou redução dos estoques semanais.",
+    "editorialNote": "Informar unidade e distinguir sequência de causalidade."
+  },
+  {
+    "id": "exemplo-04",
+    "kind": "economia",
+    "scenario": "fictional",
+    "structure": "Inflação",
+    "facts": "O índice de preços subiu 0,3% no mês, ante 0,5% no anterior. Alimentação desacelerou.",
+    "title": "Inflação desacelera para 0,3% no mês",
+    "summary": "O índice de preços subiu 0,3%, após avanço de 0,5% no mês anterior. A menor alta dos alimentos contribuiu para a desaceleração.",
+    "editorialNote": "Comparar períodos equivalentes."
+  },
+  {
+    "id": "exemplo-05",
+    "kind": "economia",
+    "scenario": "fictional",
+    "structure": "Decisão de juros",
+    "facts": "O banco central manteve a taxa em 12% ao ano. O comunicado citou expectativas de inflação elevadas. A autoridade disse que seguirá avaliando os próximos dados.",
+    "title": "Banco central mantém juros em 12% ao ano",
+    "summary": "A autoridade monetária manteve a taxa básica em 12% ao ano. No comunicado, apontou expectativas de inflação elevadas e disse que seguirá avaliando os próximos dados.",
+    "editorialNote": "Separar decisão tomada de orientação futura."
+  },
+  {
+    "id": "exemplo-06",
+    "kind": "economia",
+    "scenario": "fictional",
+    "structure": "Atividade",
+    "facts": "A produção industrial caiu 0,6% no mês. A fabricação de veículos teve a maior contribuição negativa.",
+    "title": "Produção industrial cai 0,6% no mês",
+    "summary": "A produção industrial recuou 0,6% em relação ao mês anterior. A fabricação de veículos teve a maior contribuição negativa para o resultado.",
+    "editorialNote": "Nomear a base de comparação."
+  },
+  {
+    "id": "exemplo-07",
+    "kind": "empresas",
+    "scenario": "fictional",
+    "structure": "Balanço",
+    "facts": "A varejista Horizonte teve lucro de R$ 120 milhões no trimestre, ante R$ 90 milhões um ano antes. Receita cresceu 8%.",
+    "title": "Horizonte registra lucro de R$ 120 milhões",
+    "summary": "A varejista Horizonte registrou lucro trimestral de R$ 120 milhões, ante R$ 90 milhões no mesmo período do ano anterior. A receita cresceu 8% na comparação anual.",
+    "editorialNote": "Preservar período e unidade dos resultados."
+  },
+  {
+    "id": "exemplo-08",
+    "kind": "empresas",
+    "scenario": "fictional",
+    "structure": "Aquisição anunciada",
+    "facts": "A fabricante Vale Azul propôs comprar a Tecelagem Sul por R$ 400 milhões. A operação depende de aprovação do órgão concorrencial.",
+    "title": "Vale Azul propõe compra da Tecelagem Sul",
+    "summary": "A fabricante Vale Azul anunciou uma proposta de R$ 400 milhões pela Tecelagem Sul. A operação ainda depende de aprovação da autoridade concorrencial.",
+    "editorialNote": "Usar o estágio real da operação."
+  },
+  {
+    "id": "exemplo-09",
+    "kind": "empresas",
+    "scenario": "fictional",
+    "structure": "Investimento",
+    "facts": "A transportadora Rota Nova anunciou investimento de R$ 250 milhões em três anos para renovar a frota.",
+    "title": "Rota Nova prevê investir R$ 250 milhões na frota",
+    "summary": "A transportadora Rota Nova planeja aplicar R$ 250 milhões na renovação de veículos ao longo de três anos. O valor foi anunciado pela empresa.",
+    "editorialNote": "Tratar investimento previsto como plano."
+  },
+  {
+    "id": "exemplo-10",
+    "kind": "cripto",
+    "scenario": "fictional",
+    "structure": "Cotação",
+    "facts": "O bitcoin caiu 3% em 24 horas e era negociado a US$ 62 mil às 10h de Brasília.",
+    "title": "Bitcoin recua 3% em 24 horas",
+    "summary": "O bitcoin era negociado a US$ 62 mil às 10h de Brasília, com queda de 3% nas últimas 24 horas. A cotação pode variar ao longo do dia.",
+    "editorialNote": "Incluir horário e janela de variação."
+  },
+  {
+    "id": "exemplo-11",
+    "kind": "cripto",
+    "scenario": "fictional",
+    "structure": "Regulação",
+    "facts": "O regulador publicou consulta sobre regras de custódia de criptoativos. Contribuições podem ser enviadas até 30 de junho.",
+    "title": "Regulador abre consulta sobre custódia de criptoativos",
+    "summary": "A proposta trata das obrigações de empresas que guardam criptoativos de clientes. A consulta recebe contribuições até 30 de junho e ainda não estabelece uma regra definitiva.",
+    "editorialNote": "Distinguir consulta de norma aprovada."
+  },
+  {
+    "id": "exemplo-12",
+    "kind": "cripto",
+    "scenario": "fictional",
+    "structure": "Serviço interrompido",
+    "facts": "A plataforma Atlas informou que suspendeu saques de uma rede após falha técnica. Depósitos seguem disponíveis. Não informou prazo de retorno.",
+    "title": "Atlas suspende saques em uma rede de criptoativos",
+    "summary": "A plataforma Atlas interrompeu os saques de uma rede após uma falha técnica, segundo a empresa. Os depósitos seguem disponíveis e não há prazo informado para a retomada.",
+    "editorialNote": "Atribuir a informação e preservar incertezas."
+  },
+  {
+    "id": "exemplo-13",
+    "kind": "explicativa",
+    "scenario": "fictional",
+    "structure": "Conceito",
+    "facts": "Uma taxa prefixada é definida na compra e vale até o vencimento se as condições contratadas forem cumpridas. O preço do título pode oscilar antes disso.",
+    "title": "O que significa taxa prefixada",
+    "summary": "Na renda fixa prefixada, a taxa é definida no momento da compra. Se o título for vendido antes do vencimento, seu preço pode mudar conforme os juros de mercado.",
+    "editorialNote": "Explicar o termo com a condição relevante."
+  },
+  {
+    "id": "exemplo-14",
+    "kind": "explicativa",
+    "scenario": "fictional",
+    "structure": "Indicador",
+    "facts": "Um índice de preços mede a variação de uma cesta de bens e serviços. A cesta usa pesos médios que diferem dos gastos individuais.",
+    "title": "Por que a inflação de cada família pode variar",
+    "summary": "O índice de preços acompanha uma cesta de bens e serviços com pesos médios. Uma família que gasta mais com aluguel, por exemplo, pode sentir uma variação diferente da registrada pelo índice.",
+    "editorialNote": "Usar exemplo curto e concreto."
+  },
+  {
+    "id": "exemplo-15",
+    "kind": "explicativa",
+    "scenario": "fictional",
+    "structure": "Efeito no cotidiano",
+    "facts": "O câmbio afeta custos de produtos importados. Estoques e contratos podem atrasar o repasse ao consumidor.",
+    "title": "Como o dólar pode afetar preços de importados",
+    "summary": "Uma alta do dólar pode elevar o custo de reposição de produtos importados. O efeito no preço das lojas depende dos estoques, dos contratos e das margens de cada empresa.",
+    "editorialNote": "Descrever o mecanismo sem prometer repasse."
+  },
+  {
+    "id": "exemplo-16",
+    "kind": "renda-fixa",
+    "scenario": "fictional",
+    "structure": "Leilão de títulos",
+    "facts": "O Tesouro vendeu R$ 4 bilhões em títulos prefixados. A taxa do papel com vencimento em 2030 foi de 11,4% ao ano.",
+    "title": "Tesouro vende R$ 4 bilhões em títulos prefixados",
+    "summary": "No leilão, o Tesouro vendeu R$ 4 bilhões em papéis prefixados. O título com vencimento em 2030 saiu a uma taxa de 11,4% ao ano.",
+    "editorialNote": "Identificar título, vencimento e taxa."
+  },
+  {
+    "id": "exemplo-17",
+    "kind": "renda-fixa",
+    "scenario": "fictional",
+    "structure": "Taxas futuras",
+    "facts": "O contrato de DI para janeiro de 2029 caiu de 12,8% para 12,6% ao ano. A mudança ocorreu na sessão anterior ao dado de inflação.",
+    "title": "Juros futuros recuam antes de dado de inflação",
+    "summary": "A taxa do contrato de DI para janeiro de 2029 passou de 12,8% para 12,6% ao ano. O mercado aguardava a divulgação do índice de preços no dia seguinte.",
+    "editorialNote": "Não confundir taxa futura com taxa básica vigente."
+  },
+  {
+    "id": "exemplo-18",
+    "kind": "renda-fixa",
+    "scenario": "fictional",
+    "structure": "Pagamento",
+    "facts": "O fundo de renda fixa Cedro informou distribuição de R$ 0,70 por cota em 15 de julho. Têm direito os cotistas registrados em 10 de julho.",
+    "title": "Cedro anuncia distribuição de R$ 0,70 por cota",
+    "summary": "O fundo de renda fixa Cedro informou que pagará R$ 0,70 por cota em 15 de julho. O pagamento será destinado aos cotistas registrados em 10 de julho, conforme o comunicado.",
+    "editorialNote": "Distinguir data de referência e de pagamento."
+  }
+]

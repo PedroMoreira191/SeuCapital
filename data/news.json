@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "chips",
+    "title": "Congresso dos EUA aprova controles sobre exportação de chips",
+    "summary": "O projeto pode restringir o acesso da China a chips avançados e equipamentos de fabricação. A proposta ainda depende da decisão presidencial. A ASML manifestou preocupação com os efeitos sobre a cadeia de semicondutores.",
+    "daily": "Uma redução na oferta de componentes pode encarecer alguns eletrônicos.",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3",
+    "topics": [
+      "exterior",
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 5,
+    "image": {
+      "src": "./assets/laminas-silicio.jpg",
+      "alt": "Lâminas de silício e componentes eletrônicos em exposição no Museu de Mineralogia de Munique",
+      "caption": "Lâminas de silício e componentes em exposição no Museu de Mineralogia de Munique",
+      "credit": "ArticCynda / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silicon_wafers.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "region": "exterior",
+    "featured": true
+  },
+  {
+    "id": "wall-street",
+    "title": "Tecnologia pressiona bolsas americanas",
+    "summary": "A queda de ações ligadas a semicondutores pressionou os índices americanos. A Nvidia esteve entre os destaques negativos após a votação das medidas de exportação.",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b",
+    "topics": [
+      "exterior",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 5,
+    "region": "exterior"
+  },
+  {
+    "id": "asia",
+    "title": "Bolsas asiáticas recuam com queda de tecnologia",
+    "summary": "Kospi, Nikkei e o índice de Xangai recuaram na atualização citada pela Moomoo. Os percentuais de fechamento ainda precisam de confirmação.",
+    "source": "Moomoo",
+    "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-tuesday-december-22-2026-117829511806981",
+    "topics": [
+      "exterior",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "europa",
+    "title": "Bolsa europeia avança enquanto ASML recua",
+    "summary": "O STOXX 600 subiu 0,5%, enquanto a ASML caiu 3,3%, segundo a Stocknow. Os valores se referem ao horário da publicação.",
+    "source": "Stocknow",
+    "url": "https://stocknow.ai/en/breaking-news/tojfr3joc9afpuvjlu57a1c6/european-market-wrap-22nd-december-2026",
+    "topics": [
+      "exterior",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 2,
+    "region": "exterior",
+    "storyGroup": "bolsas-europeias"
+  },
+  {
+    "id": "petroleo",
+    "title": "Petróleo sobe com ataques no Oriente Médio",
+    "summary": "O petróleo avançou diante de notícias de ataques a petroleiros e instalações sauditas, ampliando preocupações com a oferta.",
+    "daily": "Uma alta persistente do petróleo pode pressionar os preços dos combustíveis.",
+    "source": "RTÉ",
+    "url": "https://www.rte.ie/news/business/2026/1222/1603830-oil-prices-jump-3-on-escalating-middle-east-attacks/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "petroleo-golfo"
+  },
+  {
+    "id": "nakilat",
+    "title": "Navio de gás da Nakilat teria sido atingido no Golfo",
+    "summary": "A fonte relata que um navio da companhia catariana foi atingido no Golfo, sem feridos. A informação aguarda confirmação independente.",
+    "source": "Global Eye",
+    "url": "https://globaleye24.com/news/oil-jumps-as-tanker-attacks-widen-across-gulf-and-red-sea-6566",
+    "topics": [
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 2,
+    "region": "exterior"
+  },
+  {
+    "id": "fed",
+    "title": "Mercado acompanha possibilidade de alta dos juros americanos",
+    "summary": "A TMGM registrou em 21 de dezembro uma probabilidade de 83% de alta dos juros americanos em janeiro. A estimativa pode mudar até a reunião.",
+    "source": "TMGM",
+    "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-21",
+    "topics": [
+      "economia",
+      "renda-fixa",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "bitcoin",
+    "title": "Bitcoin gira em torno de US$ 45.300",
+    "summary": "A Finscans informou cotação próxima de US$ 45.300. O horário da cotação ainda precisa de confirmação.",
+    "source": "Finscans",
+    "url": "https://finscans.com/news/2026/12/22/bitcoin-stagnates-at-45k-as-nvidia-drops-5-on-china-chip",
+    "topics": [
+      "cripto",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 2,
+    "region": "exterior"
+  },
+  {
+    "id": "ibovespa",
+    "title": "Ibovespa recua e dólar sobe durante o pregão",
+    "summary": "Por volta das 13h30, o Ibovespa caía 1,56% e o dólar era negociado a R$ 5,671, segundo o DCI.",
+    "daily": "Um dólar mais caro pode elevar o custo de produtos importados.",
+    "source": "DCI",
+    "url": "https://dci.com.br/economia/dolar-hoje/dolar-sobe-para-r-567-e-ibovespa-cai-com-pressao-do-exterior-nesta-terca-feira",
+    "topics": [
+      "acoes",
+      "economia"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 5,
+    "region": "brasil"
+  },
+  {
+    "id": "reforma",
+    "title": "Acordo adia cobrança de tributos da reforma",
+    "summary": "Um acordo homologado no STF prevê adiar para março de 2027 o início da cobrança efetiva de novos tributos sobre o consumo. O processo ainda está sujeito a desdobramentos no STF.",
+    "daily": "O prazo adicional pode dar às empresas mais tempo para ajustar a emissão de notas fiscais.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "reforma-tributaria"
+  },
+  {
+    "id": "focus",
+    "title": "Projeção de inflação de 2027 sobe no Focus",
+    "summary": "A Exame citou uma projeção de IPCA de 5,38% para 2027. O número ainda precisa de conferência no boletim Focus correspondente.",
+    "source": "Exame",
+    "url": "https://exame.com/invest/mercados/ibovespa-hoje-22-12-2026/",
+    "topics": [
+      "economia",
+      "renda-fixa"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "localiza",
+    "title": "Localiza aprova cerca de R$ 632,7 milhões em JCP",
+    "summary": "A companhia aprovou a distribuição de juros sobre capital próprio. O valor por ação e as datas constam do comunicado aos acionistas.",
+    "source": "ADVFN",
+    "url": "https://br.advfn.com/jornal/2026/12/momento-b3-axia-energia-petroreconcavo-localiza-multiplan-e-os-principais-destaques-desta-terca-feira-22",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "cemig",
+    "title": "Concessões de usinas da Cemig são prorrogadas",
+    "summary": "A ADVFN informou a prorrogação das concessões das usinas de Emborcação e Nova Ponte. Os prazos ainda precisam de conferência no ato oficial.",
+    "source": "ADVFN",
+    "url": "https://br.advfn.com/jornal/2026/12/momento-b3-axia-energia-petroreconcavo-localiza-multiplan-e-os-principais-destaques-desta-terca-feira-22",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "axia",
+    "title": "Axia Energia informa liquidação de debêntures",
+    "summary": "A ADVFN informou uma operação de R$ 1,1 bilhão em debêntures. Os detalhes da liquidação ainda precisam de confirmação no comunicado da companhia.",
+    "source": "ADVFN",
+    "url": "https://br.advfn.com/jornal/2026/12/momento-b3-axia-energia-petroreconcavo-localiza-multiplan-e-os-principais-destaques-desta-terca-feira-22",
+    "topics": [
+      "empresas",
+      "renda-fixa"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "vamos",
+    "title": "Vamos anuncia R$ 240 milhões em JCP",
+    "summary": "A Vamos anunciou juros sobre capital próprio. O Investidor10 registrou alta das ações na abertura do pregão.",
+    "source": "Investidor10",
+    "url": "https://investidor10.com.br/noticias/vamos-vamo3-anuncia-r-240-milhoes-em-jcp-e-acoes-disparam-mais-de-5-124625/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "petrobras",
+    "title": "Calendário indica data ex de provento da Petrobras",
+    "summary": "O calendário do Safra indica provento de R$ 0,5937 por ação. A data e a classe da ação ainda precisam de confirmação no comunicado da Petrobras.",
+    "source": "Safra",
+    "url": "https://oespecialista.safra.com.br/calendario-dividendos-acoes/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "aquisicoes",
+    "title": "Capital One e Trane anunciam operações de aquisição",
+    "summary": "O HDFC Sky relatou propostas pela Cars.com e pela Baltimore Aircoil, de US$ 993 milhões e US$ 6,75 bilhões, respectivamente. Os anúncios de 21 de dezembro ainda precisam de conferência.",
+    "source": "HDFC Sky",
+    "url": "https://hdfcsky.com/news/amgen-falls-0-78percent-on-7-1b-deal-trane-dupont-decline-after-acquisitions-sana-surges-30-65percent-dec-22-2026",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 2,
+    "region": "exterior"
+  },
+  {
+    "id": "chubb",
+    "title": "Chubb e AppLovin anunciam operações",
+    "summary": "A Squawk News mencionou a compra da ASSA Seguros pela Chubb e uma proposta da AppLovin pela Criteo. Os valores e as condições ainda aguardam confirmação.",
+    "source": "Squawk News",
+    "url": "https://squawknews.com/brief/livecast/2026-12-22",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 2,
+    "region": "exterior"
+  },
+  {
+    "id": "sony",
+    "title": "Sony retira proposta pela Tamron",
+    "summary": "A Sony desistiu da proposta de aquisição da fabricante de lentes Tamron, segundo comunicado da empresa.",
+    "source": "Reuters",
+    "url": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "reckitt",
+    "title": "Reckitt recua após prévia de resultados",
+    "summary": "A Everhint registrou queda de cerca de 7% nas ações da Reckitt após a divulgação de uma prévia de resultados. O percentual se refere ao horário da publicação.",
+    "source": "Everhint",
+    "url": "https://www.everhint.com/stock-market-news-december-22-2026-pre-market-last-9-hours-pacific-time/",
+    "topics": [
+      "empresas",
+      "exterior",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 2,
+    "region": "exterior"
+  },
+  {
+    "id": "amrize",
+    "title": "Elliott revela participação na Amrize",
+    "summary": "A gestora informou possuir participação relevante na Amrize e pretende dialogar com o conselho. Ações avançaram na sessão citada pela Boursorama.",
+    "source": "Boursorama",
+    "url": "https://www.boursorama.com/bourse/actualites/elliott-betonne-amrize-reckitt-boit-la-tasse-et-les-puces-grillent-ac50e00aa4772c9591d6af9d844838dc",
+    "topics": [
+      "empresas",
+      "exterior",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22",
+    "relevance": 2,
+    "region": "exterior"
+  },
+  {
+    "id": "casas-bahia-propoe-renegociar-r-17-3-bilhoes-em",
+    "title": "Casas Bahia propõe renegociar R$ 17,3 bilhões em recuperação judicial",
+    "summary": "O plano apresentado pela varejista prevê descontos sobre parte dos créditos e medidas para recuperar a geração de caixa. A proposta ainda depende da aprovação dos credores, e especialistas apontam que a operação também precisa melhorar para sustentar a recuperação.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22T20:28:53.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "image": {
+      "src": "./assets/casas-bahia-tijuca.jpg",
+      "alt": "Fachada de uma loja Casas Bahia na Tijuca, no Rio de Janeiro",
+      "caption": "Loja das Casas Bahia na Tijuca, Rio de Janeiro, em 2010",
+      "credit": "Junius / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casas_Bahia_1.jpg",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  {
+    "id": "petroleo-sobe-cerca-de-3-com-tensoes-no-oriente",
+    "title": "Petróleo sobe cerca de 3% com tensões no Oriente Médio",
+    "summary": "O Brent avançou 3,1% e fechou a US$ 91,34 por barril, enquanto o WTI ganhou 3,27%. A continuidade de ataques ao transporte marítimo no Golfo elevou a preocupação com possíveis interrupções no abastecimento.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-22T20:21:34.000Z",
+    "relevance": 5,
+    "daily": "Uma alta prolongada do petróleo pode pressionar os preços dos combustíveis.",
+    "region": "exterior",
+    "storyGroup": "petroleo-golfo"
+  },
+  {
+    "id": "samuel-pessoa-e-convidado-para-a-secretaria-de-p",
+    "title": "Samuel Pessôa é convidado para a Secretaria de Política Econômica",
+    "summary": "Segundo o Estadão/Broadcast, Luiz Carlos Trabuco convidou o economista para assumir a secretaria em 2027. A indicação ainda não foi oficializada. Pesquisador do BTG Pactual e da FGV Ibre, Pessôa defende mudanças nas regras de despesas públicas.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/politica/quem-e-samuel-pessoa-economista-convidado-por-trabuco-para-integrar-a-fazenda/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-22T20:19:47.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "dolar-fecha-a-r-5-65-em-sessao-de-pouca-liquidez",
+    "title": "Dólar fecha a R$ 5,65 em sessão de pouca liquidez",
+    "summary": "A moeda caiu 0,05% no mercado à vista e encerrou o dia a R$ 5,6534. Com poucos negócios na semana do Natal, investidores acompanharam a agenda de inflação e as notícias sobre a futura equipe econômica.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/dolar-22-12-26-lils/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22T20:05:34.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "juros-futuros-recuam-antes-de-dados-de-inflacao",
+    "title": "Juros futuros recuam antes de dados de inflação",
+    "summary": "As taxas dos contratos de DI terminaram em leve queda, com negócios reduzidos antes do Natal. O contrato de janeiro de 2028 fechou a 13,54% ao ano. O mercado aguardava dados de inflação do Brasil e dos Estados Unidos na quarta-feira.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-recuam-de-olho-em-dados-de-inflacao/",
+    "topics": [
+      "renda-fixa",
+      "economia"
+    ],
+    "publishedAt": "2026-12-22T20:05:22.000Z",
+    "relevance": 5,
+    "region": "brasil"
+  },
+  {
+    "id": "fundo-gerido-pelo-btg-vence-leilao-de-rodovias-n",
+    "title": "Fundo gerido pelo BTG vence leilão de rodovias na Bahia",
+    "summary": "O fundo Warehouse Infra Rodovias venceu a concessão de 30 anos de trechos das BR-116 e BR-324, oferecendo desconto de 19,45% na tarifa de pedágio. O projeto prevê até R$ 23,4 bilhões em investimentos e custos operacionais ao longo do contrato.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/btg-abre-nova-rota-de-expansao-apos-conquistar-concessao-rota-2-de-julho-na-bahia-ffgo/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22T19:52:34.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "pf-apreende-dinheiro-em-operacao-que-investiga-s",
+    "title": "PF apreende dinheiro em operação que investiga suspeitas financeiras",
+    "summary": "A Polícia Federal apreendeu R$ 110 mil em espécie em um hangar ligado ao advogado Willer Tomaz, em Brasília, segundo o InfoMoney. A operação apura suspeitas de lavagem de dinheiro e evasão de divisas relacionadas a empresas e plataformas de apostas. As suspeitas estão sob investigação.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/politica/pf-apreende-r-110-mil-em-hangar-ligado-a-willer-tomaz/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-22T19:32:15.000Z",
+    "relevance": 2,
+    "region": "brasil"
+  },
+  {
+    "id": "bolsa-europeia-sobe-pelo-quarto-pregao-com-apoio",
+    "title": "Bolsa europeia sobe pelo quarto pregão com apoio das montadoras",
+    "summary": "O índice STOXX 600 avançou 0,5%, para 650,54 pontos. O setor automotivo ganhou 1,8% e ajudou a compensar a fraqueza das ações de tecnologia.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/acoes-europeias-ampliam-sequencia-de-alta-para-quatro-pregoes-com-setor-automotivo/",
+    "topics": [
+      "exterior",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-22T19:29:06.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "bolsas-europeias"
+  },
+  {
+    "id": "ouro-acumula-terceira-queda-antes-de-dados-de-in",
+    "title": "Ouro acumula terceira queda antes de dados de inflação dos EUA",
+    "summary": "O contrato de ouro para fevereiro recuou 0,79%, a US$ 3.607,30 por onça-troy. A expectativa de juros americanos mais altos e a alta dos rendimentos dos títulos do Tesouro pressionaram o metal, segundo a cobertura do mercado.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/ouro-22-12-26-lils/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-22T19:18:27.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "fs-inaugura-quarta-usina-de-etanol-de-milho-apos",
+    "title": "FS inaugura quarta usina de etanol de milho após investir R$ 2 bilhões",
+    "summary": "A nova unidade da FS em Campo Novo do Parecis, em Mato Grosso, tem capacidade para produzir 580 milhões de litros por ano. Com a fábrica, a capacidade instalada da empresa chega a 3,4 bilhões de litros anuais, segundo a companhia.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/fs-inaugura-quarta-usina-de-etanol-de-milho-com-investimento-de-r-2-bilhoes/",
+    "topics": [
+      "empresas"
+    ],
+    "publishedAt": "2026-12-22T18:50:50.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "negocios-de-fusoes-e-aquisicoes-na-defesa-somam",
+    "title": "Negócios de fusões e aquisições na defesa somam US$ 74,4 bilhões",
+    "summary": "As operações do setor de defesa alcançaram US$ 74,4 bilhões em 2026, segundo dados da Dealogic citados pelo Money Times. O montante supera em 86% os US$ 40 bilhões de 2025. Analistas relacionam o movimento ao aumento dos gastos com defesa e segurança.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/fusoes-e-aquisicoes-ultrapassam-us-74-bi-na-industria-de-defesa-em-2026-entenda-como-preparar-a-sua-empresa-para-operacoes-de-mas-lbrdjm065/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "relevance": 3,
+    "region": "exterior"
+  },
+  {
+    "id": "nvidia-prepara-mudancas-nos-controles-de-conform",
+    "title": "Nvidia prepara mudanças nos controles de conformidade",
+    "summary": "O presidente-executivo da Nvidia, Jensen Huang, afirmou que a empresa está revendo seus controles de conformidade e segurança. Entre as medidas anunciadas está a nomeação de um diretor de compliance que se reportará ao conselho.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/ceo-da-nvidia-detalha-reformulacao-de-compliance-para-reconstruir-confianca-igdl/",
+    "topics": [
+      "empresas",
+      "acoes",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-22T17:55:26.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "receita-abre-consulta-a-lote-de-restituicao-da-m",
+    "title": "Receita abre consulta a lote de restituição da malha fina",
+    "summary": "A consulta ao lote de dezembro foi aberta para 141.594 contribuintes que regularizaram pendências ou têm restituições residuais. A Receita informou que pagará R$ 498,5 milhões em 30 de dezembro. A consulta está disponível no site e no aplicativo do órgão.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-22T09:54:00.000Z",
+    "relevance": 4,
+    "daily": "Quem entregou a declaração pode consultar a restituição no serviço Meu Imposto de Renda.",
+    "region": "brasil"
+  },
+  {
+    "id": "pix-bate-recorde-com-331-3-milhoes-de-transacoes",
+    "title": "Pix bate recorde com 331,3 milhões de transações em um dia",
+    "summary": "O Banco Central informou que o Pix movimentou R$ 220,7 bilhões em 18 de dezembro. O número de transferências superou o recorde anterior, de 330,5 milhões, registrado no início do mês.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-21T16:41:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "entidades-empresariais-apoiam-prazo-maior-para-a",
+    "title": "Entidades empresariais apoiam prazo maior para a reforma tributária",
+    "summary": "Confederações da indústria, comércio, agropecuária e transporte apoiaram a proposta de adiar para março de 2027 a cobrança dos novos tributos. As entidades citaram a necessidade de mais tempo para adaptação. O acordo estava sujeito à avaliação do STF quando divulgado.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-19T21:20:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "reforma-tributaria"
+  },
+  {
+    "id": "gastos-de-turistas-estrangeiros-chegam-a-r-55-5",
+    "title": "Gastos de turistas estrangeiros chegam a R$ 55,5 bilhões até novembro",
+    "summary": "O Ministério do Turismo informou que visitantes internacionais gastaram R$ 55,5 bilhões no Brasil entre janeiro e novembro de 2026. O valor cresceu 7,9% em relação ao mesmo período de 2025 e superou a meta anual do plano nacional de turismo.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-19T15:05:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "economia-dos-eua-cresce-4-3-em-ritmo-anualizado",
+    "title": "Economia dos EUA cresce 4,3% em ritmo anualizado no terceiro trimestre",
+    "summary": "O PIB americano cresceu a uma taxa anualizada de 4,3% no terceiro trimestre. A estimativa final do Departamento de Análise Econômica manteve o resultado da segunda leitura, em linha com a previsão dos economistas consultados pela Reuters.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/economia/pib-eua-terceiro-trimestre-2026-estimativa-final/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T13:33:35.000Z",
+    "relevance": 5,
+    "region": "exterior"
+  },
+  {
+    "id": "nucleo-do-pce-dos-eua-sobe-0-2-em-novembro",
+    "title": "Núcleo do PCE dos EUA sobe 0,2% em novembro",
+    "summary": "O núcleo do índice de preços PCE avançou 0,2% em novembro ante outubro e 3,4% em 12 meses. O indicador exclui alimentos e energia. O PCE cheio subiu 0,1% no mês e 3,8% em 12 meses.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/economia/inflacao-nos-eua-nucleo-pce-novembro-2026/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T13:32:17.000Z",
+    "relevance": 5,
+    "region": "exterior"
+  },
+  {
+    "id": "axia-aprova-resgate-de-acoes-preferenciais-por-r",
+    "title": "Axia aprova resgate de ações preferenciais por R$ 2,2 bilhões",
+    "summary": "O conselho da Axia Energia aprovou o resgate das 44,5 milhões de ações preferenciais classe C ainda em circulação, a R$ 49,97 por ação. Os titulares podem optar pela conversão em ações ordinárias na proporção de uma para uma. O pagamento do resgate está previsto para 14 de janeiro.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/axia-energia-axia3-aprova-resgate-de-100-das-acoes-pnc-em-operacao-de-r-22-bilhoes-lmrs/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T13:29:16.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "eneva-firma-acordo-para-avaliar-campos-de-petrol",
+    "title": "Eneva firma acordo para avaliar campos de petróleo na Venezuela",
+    "summary": "A Eneva assinou um memorando de entendimento com o governo venezuelano para avaliar campos terrestres de petróleo. A empresa terá 120 dias para negociar condições, com possibilidade de prorrogação. O acordo ainda não estabelece um investimento definitivo.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/eneva-enev3-da-1o-passo-na-venezuela-e-bancos-veem-nova-avenida-de-crescimento/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T13:25:40.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "acoes-de-petrobras-prio-e-brava-recuam-com-queda",
+    "title": "Ações de Petrobras, PRIO e Brava recuam com queda do petróleo",
+    "summary": "As ações de Petrobras, PRIO e Brava caíam entre 1,5% e 2% na sessão desta quarta-feira. O Brent recuava para menos de US$ 92 por barril, após cinco dias de alta. As cotações eram do pregão em andamento.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T13:21:32.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "ibovespa-cai-0-21-as-10h10-com-inflacao-no-radar",
+    "title": "Ibovespa cai 0,21% às 10h10 com inflação no radar",
+    "summary": "O Ibovespa recuava 0,21%, aos 165.592 pontos, por volta das 10h10 de Brasília. O dólar à vista estava próximo de R$ 5,65. O mercado acompanhava o IPCA-15 brasileiro e a divulgação do PCE americano.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/ibovespa-5-coisas-23-12-26-lils/",
+    "topics": [
+      "acoes",
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T13:18:34.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "ibovespa-2312"
+  },
+  {
+    "id": "santander-lanca-oferta-de-troca-de-acoes-do-sant",
+    "title": "Santander lança oferta de troca de ações do Santander Brasil",
+    "summary": "O Santander abriu uma oferta voluntária para trocar ações e units do banco brasileiro por BDRs do grupo espanhol. O edital prevê leilão na B3 em 28 de janeiro de 2027, sem exigência de adesão mínima. A relação de troca varia conforme o tipo de papel.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/santander-lanca-oferta-de-troca-de-acoes-do-santander-brasil-com-leilao-em-janeiro/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T13:15:16.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "santander-oferta"
+  },
+  {
+    "id": "petrobras-contrata-yinson-para-construir-a-plata",
+    "title": "Petrobras contrata Yinson para construir a plataforma P-88",
+    "summary": "A Petrobras assinou contrato com a Yinson para construir a P-88, que será usada na revitalização do campo de Albacora, na Bacia de Campos. A plataforma terá capacidade para produzir até 120 mil barris de petróleo por dia. A entrada em operação está prevista para 2031.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/petrobras-assina-contrato-com-a-yinson-para-construcao-da-p-88/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T13:14:05.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "ibovespa-inicia-sessao-em-queda-perto-dos-165-3",
+    "title": "Ibovespa inicia sessão em queda perto dos 165,3 mil pontos",
+    "summary": "O Ibovespa operava perto de 165,3 mil pontos nos primeiros negócios desta quarta-feira. Petrobras recuava, enquanto grandes bancos subiam. O dólar comercial oscilava perto de R$ 5,65.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+    "topics": [
+      "acoes",
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T13:06:48.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "ibovespa-2312"
+  },
+  {
+    "id": "agora-divulga-projecoes-para-jbs-e-csn-em-operac",
+    "title": "Ágora divulga projeções para JBS e CSN em operações de curto prazo",
+    "summary": "A Ágora apontou possível alta para JBS e queda para CSN em sua análise do pregão de 23 de dezembro. As estimativas se referem a operações intradiárias e não garantem retorno.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/day-trade-compre-jbs-jbss32-e-venda-csn-csna3-para-ganhar-ate-14-hoje-23-segundo-a-agora/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T12:54:58.000Z",
+    "relevance": 2,
+    "region": "brasil"
+  },
+  {
+    "id": "arsae-mg-aprova-reajuste-medio-de-7-74-nas-tarif",
+    "title": "Arsae-MG aprova reajuste médio de 7,74% nas tarifas da Copasa",
+    "summary": "A agência reguladora de Minas Gerais aprovou reajuste médio de 7,74% nas tarifas da Copasa, com vigência a partir de 22 de janeiro de 2027, segundo a empresa. Analistas do Citi esperavam 4,3%.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/arsae-mg-fixa-reajuste-tarifario-medio-da-copasa-em-774-para-2027/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T12:45:50.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "minerio-de-ferro-reduz-ganhos-apos-atingir-minim",
+    "title": "Minério de ferro reduz ganhos após atingir mínima de quatro anos",
+    "summary": "O contrato mais negociado de minério de ferro em Dalian fechou o pregão diurno em alta de 0,4%, a 621,5 iuanes por tonelada. O papel havia atingido 614 iuanes na segunda-feira. A oferta elevada e a demanda fraca limitaram a recuperação, segundo a Reuters.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/minerio-de-ferro-reduz-ganhos-apos-se-recuperar-das-minimas-de-quatro-anos/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-23T12:44:21.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "santander-recebe-autorizacoes-para-oferta-de-per",
+    "title": "Santander recebe autorizações para oferta de permuta no Brasil",
+    "summary": "A CVM registrou a oferta voluntária de troca de ações e units do Santander Brasil por BDRs do controlador. A B3 autorizou a negociação dos recibos e o leilão. Nos Estados Unidos, o banco informou ter solicitado o registro à SEC, ainda sem eficácia.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/santander-sanb11-lanca-opa-de-permuta-no-brasil-e-oferta-nos-eua-apos-aval-da-cvm-e-da-b3-veja-lmrs/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T12:35:40.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "santander-oferta"
+  },
+  {
+    "id": "ipca-15-sobe-0-67-em-dezembro-e-acumula-5-08-no",
+    "title": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% no ano",
+    "summary": "O IPCA-15 avançou 0,67% em dezembro, após alta de 0,22% em novembro, informou o IBGE. O índice acumulou 5,08% em 12 meses, ante 4,64% na leitura anterior. Entre os nove grupos pesquisados, apenas artigos de residência tiveram queda de preços.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/ipca-15-sobe-067-em-dezembro-ante-alta-de-022-em-novembro-lmrs/",
+    "topics": [
+      "renda-fixa",
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T12:08:02.000Z",
+    "relevance": 5,
+    "region": "brasil"
+  },
+  {
+    "id": "quaest-registra-47-de-aprovacao-e-45-de-desaprov",
+    "title": "Quaest registra 47% de aprovação e 45% de desaprovação ao governo Lula",
+    "summary": "A pesquisa Quaest divulgada nesta quarta-feira registrou 47% de aprovação e 45% de desaprovação ao governo Lula. Na pesquisa de novembro, os índices eram de 48% e 44%. Foram feitas 25.786 entrevistas entre 16 e 20 de dezembro.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/quaest-mostra-que-47-aprovam-o-governo-do-presidente-lula-e-45-desaprovam/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T11:39:31.000Z",
+    "relevance": 2,
+    "region": "brasil"
+  },
+  {
+    "id": "oncoclinicas-adia-conclusao-de-investigacao-e-in",
+    "title": "Oncoclínicas adia conclusão de investigação e inclui nomes no conselho",
+    "summary": "A Oncoclínicas passou a prever a conclusão dos trabalhos do comitê independente para a primeira semana de março de 2027. A companhia também incluiu sete candidatos indicados pelo fundo UBS Lumen no boletim de votação da assembleia de 15 de janeiro.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/oncoclinicas-onco3-adia-investigacao-independente-e-recebe-indicacao-de-sete-nomes-para-o-conselho-lmrs/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T11:31:33.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "trabuco-prepara-equipe-da-fazenda-segundo-fontes",
+    "title": "Trabuco prepara equipe da Fazenda, segundo fontes",
+    "summary": "Samuel Pessôa foi indicado para a Secretaria de Política Econômica e George Santoro para a secretaria executiva, segundo fontes ouvidas pelo Money Times. A definição dos nomes ainda depende de conversa com o presidente Lula.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/trabuco-escolhe-samuel-pessoa-e-santoro-para-compor-sua-equipe-segundo-fontes/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T11:25:52.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "rodoviaria-do-rio-preve-mais-de-865-mil-viajante",
+    "title": "Rodoviária do Rio prevê mais de 865 mil viajantes até 4 de janeiro",
+    "summary": "A Rodoviária do Rio estima mais de 865 mil embarques e desembarques no período de festas até 4 de janeiro de 2027. O terminal programou 27.390 ônibus, incluindo 7.919 viagens extras, entre partidas e chegadas.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-23T10:27:00.000Z",
+    "relevance": 2,
+    "region": "brasil"
+  },
+  {
+    "id": "banco-central-informa-exposicao-de-dados-de-471",
+    "title": "Banco Central informa exposição de dados de 471 mil chaves Pix",
+    "summary": "O Banco Central informou que dados cadastrais ligados a 471.843 chaves Pix da Neon Pagamentos foram expostos entre agosto e novembro. Segundo o BC, saldos, senhas e extratos não foram divulgados. Os clientes afetados serão avisados pelo aplicativo ou internet banking da instituição.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-22T22:49:00.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "daily": "A instituição deve avisar pelo aplicativo ou internet banking. O BC orienta a ignorar mensagens e ligações sobre esse incidente."
+  },
+  {
+    "id": "governo-do-df-envia-projeto-para-reestruturacao",
+    "title": "Governo do DF envia projeto para reestruturação do BRB",
+    "summary": "A governadora Celina Leão enviou à Câmara Legislativa do DF um projeto para executar o acordo com a União sobre a crise do BRB. A proposta prevê criar uma empresa pública não financeira para administrar parte das obrigações e dos ativos do banco.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-22T21:01:00.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "stf-aprova-regra-sobre-impacto-fiscal-de-propost",
+    "title": "STF aprova regra sobre impacto fiscal de propostas legislativas",
+    "summary": "O STF aprovou por unanimidade uma súmula que exige estimativas do impacto fiscal de propostas que elevem gastos ou benefícios tributários. A regra abrange União, estados, Distrito Federal e municípios. Sua aplicação obrigatória depende da publicação oficial.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-21T22:34:00.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "focus-eleva-projecao-de-inflacao-de-2027-para-5",
+    "title": "Focus eleva projeção de inflação de 2027 para 5,38%",
+    "summary": "O boletim Focus de 21 de dezembro mostrou que a mediana das projeções de inflação para 2027 subiu de 5,32% para 5,38%. A estimativa de 2026 permaneceu em 5,20%. As previsões são coletadas pelo Banco Central entre participantes do mercado.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "topics": [
+      "renda-fixa",
+      "economia"
+    ],
+    "publishedAt": "2026-12-21T13:45:00.000Z",
+    "relevance": 3,
+    "region": "brasil"
+  },
+  {
+    "id": "df-preve-criar-por-decreto-empresa-para-administ",
+    "title": "DF prevê criar por decreto empresa para administrar obrigações do BRB",
+    "summary": "Celina Leão afirmou que a empresa pública do Distrito Federal para administrar obrigações ligadas a depósitos e precatórios do BRB será criada por decreto até o fim de dezembro. A publicação ainda depende de avais do governo do DF e da Caixa.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/celina-leao-empresa-para-socorrer-brb-sera-criada-por-decreto-ate-fim-de-dezembro/",
+    "topics": [
+      "empresas",
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T16:07:18.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "daily": "A medida trata de obrigações ligadas a depósitos e precatórios mantidos no BRB; a estrutura ainda será formalizada."
+  },
+  {
+    "id": "bolsas-dos-eua-sobem-apos-extensao-da-tregua-com",
+    "title": "Bolsas dos EUA sobem após extensão da trégua comercial",
+    "summary": "EUA e China estenderam a trégua comercial por seis meses. Às 12h45 de Brasília, o Dow Jones subia 0,82%, o S&P 500 avançava 0,72% e o Nasdaq ganhava 0,78%. A incerteza sobre restrições americanas a chips avançados seguia no radar.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
+    "topics": [
+      "acoes",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T16:04:06.000Z",
+    "relevance": 5,
+    "region": "exterior"
+  },
+  {
+    "id": "prio-anuncia-r-1-15-bilhao-em-dividendos-e-recom",
+    "title": "PRIO anuncia R$ 1,15 bilhão em dividendos e recompra de ações",
+    "summary": "A PRIO anunciou R$ 1,15 bilhão em dividendos, cerca de R$ 1,46 por ação. Terão direito os acionistas posicionados em 30 de dezembro; o pagamento está previsto para 21 de janeiro. A companhia também autorizou a recompra de até 74,3 milhões de ações em 18 meses. Projeções de retorno para 2027 citadas por bancos são estimativas, não garantias.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T16:00:00.000Z",
+    "relevance": 5,
+    "region": "brasil"
+  },
+  {
+    "id": "concurso-da-receita-oferece-146-vagas-e-inscrico",
+    "title": "Concurso da Receita oferece 146 vagas e inscrições até fevereiro",
+    "summary": "O concurso da Receita Federal oferece 146 vagas de nível superior, com salários iniciais de R$ 22.921,71 para auditor-fiscal e R$ 12.735,99 para analista-tributário. As inscrições pela FGV vão até 4 de fevereiro de 2027, às 16h; as provas estão previstas para 21 de março.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/brasil/receita-federal-concurso-inscricoes-abertas-salarios-22-mil/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T15:45:00.000Z",
+    "relevance": 2,
+    "region": "brasil",
+    "daily": "Quem pretende participar precisa se inscrever até 4 de fevereiro e pagar a taxa correspondente ao cargo."
+  },
+  {
+    "id": "brb-preve-divulgar-balanco-de-2025-ate-o-fim-de",
+    "title": "BRB prevê divulgar balanço de 2025 até o fim de janeiro",
+    "summary": "O presidente do BRB, Nelson Souza, afirmou que o balanço de 2025 será divulgado até o fim de janeiro de 2027. Segundo ele, o atraso ocorreu durante o cumprimento de exigências do Banco Central sobre provisões para dívidas e ativos judicializados ligados ao Banco Master.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/",
+    "topics": [
+      "empresas",
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T15:41:52.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "csn-fecha-acordo-para-vender-siderurgica-na-alem",
+    "title": "CSN fecha acordo para vender siderúrgica na Alemanha por € 550 milhões",
+    "summary": "A CSN acertou a venda da siderúrgica alemã Stahlwerk Thüringen ao grupo espanhol Megasa por um valor de empresa de € 550 milhões, sujeito a ajustes e aprovação regulatória. Os ADRs da companhia subiam 4,65% em Nova York às 12h31 de Brasília.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
+    "topics": [
+      "acoes",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T15:35:40.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "salario-minimo-de-2027-sera-de-r-1-743",
+    "title": "Salário mínimo de 2027 será de R$ 1.743",
+    "summary": "Decreto publicado em edição extra do Diário Oficial fixou o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027. O valor representa aumento de R$ 122, ou 7,5%, ante os R$ 1.621 atuais.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T15:06:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "salario-minimo-2027",
+    "daily": "O novo piso vale a partir de janeiro e serve de referência para salários e benefícios vinculados ao mínimo."
+  },
+  {
+    "id": "itau-deve-investir-r-3-2-bilhoes-em-subsidiaria",
+    "title": "Itaú deve investir R$ 3,2 bilhões em subsidiária da Equatorial",
+    "summary": "A Equatorial aprovou acordo para o Itaú investir R$ 3,2 bilhões na Equatorial Distribuição. O banco receberá ações preferenciais equivalentes a 14,0674% da subsidiária; a conclusão depende de condições previstas no acordo. A Equatorial também aprovou R$ 98,9 milhões em JCP.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/conselho-da-equatorial-aprova-investimento-de-r32-bi-do-itau-em-subsidiaria-de-distribuicao/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-24T14:54:46.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "imposto-de-12-sobre-exportacao-de-petroleo-e-pro",
+    "title": "Imposto de 12% sobre exportação de petróleo é prorrogado por 60 dias",
+    "summary": "O Gecex prorrogou por 60 dias o imposto de exportação de 12% sobre petróleo bruto. A cobrança, que terminaria em 31 de dezembro, continua em janeiro e fevereiro de 2027. A decisão foi publicada no Diário Oficial em 24 de dezembro.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-24T14:30:00.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "plataforma-p-79-da-petrobras-atinge-capacidade-d",
+    "title": "Plataforma P-79 da Petrobras atinge capacidade de 180 mil barris por dia",
+    "summary": "A plataforma P-79, no campo de Búzios, chegou à capacidade nominal de 180 mil barris por dia após a entrada em operação do quarto poço produtor. Segundo a Petrobras, esse nível foi alcançado mais de dois meses antes do previsto no plano de negócios.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-24T14:06:53.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "bolsas-europeias-fecham-em-alta-em-sessao-reduzi",
+    "title": "Bolsas europeias fecham em alta em sessão reduzida",
+    "summary": "Na sessão de 24 de dezembro, o FTSE 100 subiu 0,36%, o CAC 40 avançou 0,32%, o Ibex 35 ganhou 0,35% e o PSI 20 subiu 0,32%. Frankfurt e Milão não tiveram pregão. Bancos e empresas de tecnologia avançaram.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
+    "topics": [
+      "acoes",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T14:04:02.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "eua-e-china-estendem-tregua-comercial-ate-julho",
+    "title": "EUA e China estendem trégua comercial até julho de 2027",
+    "summary": "Scott Bessent, secretário do Tesouro americano, disse que os dois países estenderam até 10 de julho de 2027 os compromissos da trégua comercial de Busan. O anúncio foi acompanhado por uma declaração conjunta dos negociadores.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan-por-6-meses/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T13:30:00.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "decreto-oficializa-salario-minimo-de-r-1-743-em",
+    "title": "Decreto oficializa salário mínimo de R$ 1.743 em 2027",
+    "summary": "O decreto 13.219 fixou o mínimo de 2027 em R$ 1.743, alta de 7,53% ante os R$ 1.621 deste ano. O cálculo considera o INPC e o crescimento do PIB de 2025, com limite de 2,5% para o ganho real.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/governo-confirma-valor-do-salario-minimo-de-2027/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T13:20:21.000Z",
+    "relevance": 3,
+    "region": "brasil",
+    "storyGroup": "salario-minimo-2027",
+    "daily": "O novo piso passa a valer em 1º de janeiro e atualiza salários e benefícios vinculados ao mínimo."
+  },
+  {
+    "id": "camara-do-df-aprova-empresa-publica-ligada-a-ree",
+    "title": "Câmara do DF aprova empresa pública ligada à reestruturação do BRB",
+    "summary": "A Câmara Legislativa do DF aprovou, por 17 votos a 7, projeto que autoriza uma empresa pública a administrar obrigações ligadas a depósitos e precatórios mantidos no BRB. O texto segue para sanção do governo distrital.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/cldf-aprova-em-2o-turno-projeto-que-cria-empresa-para-socorrer-brb-com-17-votos-favoraveis/",
+    "topics": [
+      "empresas",
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T12:30:00.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "bolsas-da-asia-fecham-em-alta-taiex-sobe-2-06",
+    "title": "Bolsas da Ásia fecham em alta; Taiex sobe 2,06%",
+    "summary": "As bolsas asiáticas fecharam em alta em 24 de dezembro, com investidores acompanhando a possível decisão de Donald Trump sobre restrições à exportação de chips. O Nikkei caiu 0,70%, enquanto o Kospi subiu 0,44% e o Taiex avançou 2,06%.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
+    "topics": [
+      "acoes",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-24T11:55:22.000Z",
+    "relevance": 4,
+    "region": "exterior"
+  },
+  {
+    "id": "conta-de-luz-nao-tera-cobranca-extra-em-janeiro",
+    "title": "Conta de luz não terá cobrança extra em janeiro",
+    "summary": "A Aneel manteve a bandeira tarifária verde em janeiro pelo quarto mês seguido. A agência relacionou a decisão ao volume de chuvas e aos níveis dos reservatórios; nessa bandeira, não há cobrança adicional na conta de luz.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-24T00:56:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "daily": "A bandeira verde significa que não haverá taxa adicional na conta de luz em janeiro."
+  },
+  {
+    "id": "dolar-fecha-a-r-5-648-e-ibovespa-sobe-na-vespera",
+    "title": "Dólar fecha a R$ 5,648 e Ibovespa sobe na véspera de Natal",
+    "summary": "No pregão de 23 de dezembro, o dólar caiu 0,1% e fechou a R$ 5,648. O Ibovespa subiu 0,63%, aos 166,9 mil pontos, em sessão de liquidez reduzida que acompanhou a confirmação de nomes da futura equipe econômica.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+    "topics": [
+      "acoes",
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T23:13:00.000Z",
+    "relevance": 4,
+    "region": "brasil"
+  },
+  {
+    "id": "receita-apreende-111-toneladas-de-mercadorias-no",
+    "title": "Receita apreende 111 toneladas de mercadorias no Porto do Rio",
+    "summary": "A Receita Federal apreendeu cinco contêineres com 111 toneladas de mercadorias avaliadas em R$ 50 milhões. Os produtos, vindos da China, apresentavam indícios de falsa declaração de conteúdo e violação de propriedade intelectual.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T21:06:00.000Z",
+    "relevance": 2,
+    "region": "brasil"
+  },
+  {
+    "id": "rio-sanciona-taxa-de-turismo-de-ate-r-20-por-dia",
+    "title": "Rio sanciona taxa de turismo de até R$ 20 por dia",
+    "summary": "O Rio sancionou uma taxa diária de turismo que pode chegar a R$ 20 para visitantes do exterior. Residentes de outros estados terão redução de 50%, com descontos adicionais por permanência; moradores do estado do Rio estão isentos. A cobrança só começa após prazo mínimo de 90 dias.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-23T14:34:00.000Z",
+    "relevance": 2,
+    "region": "brasil",
+    "daily": "A taxa poderá encarecer hospedagens de visitantes; a lei prevê isenção para moradores do estado do Rio."
+  },
+  {
+    "id": "ipca-15-sobe-0-67-em-dezembro-e-acumula-5-08-em",
+    "title": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses",
+    "summary": "O IPCA-15 avançou 0,67% em dezembro, após alta de 0,22% em novembro, e acumulou 5,08% em 12 meses. O resultado superou o teto de 4,5% da meta de inflação. Alimentação e bebidas subiram 1,34% e responderam por quase metade da alta mensal.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "topics": [
+      "economia",
+      "renda-fixa"
+    ],
+    "publishedAt": "2026-12-23T13:36:00.000Z",
+    "relevance": 5,
+    "region": "brasil"
+  },
+  {
+    "id": "anac-reforca-fiscalizacao-em-19-aeroportos-ate-6",
+    "title": "Anac reforça fiscalização em 19 aeroportos até 6 de janeiro",
+    "summary": "A Anac ampliou a fiscalização em 19 aeroportos até 6 de janeiro para acompanhar direitos dos passageiros, acessibilidade e serviços das companhias. Em atrasos acima de duas horas, as empresas devem oferecer alimentação; acima de quatro horas, hospedagem quando houver pernoite e transporte.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-22T23:12:00.000Z",
+    "relevance": 2,
+    "region": "brasil",
+    "daily": "A fiscalização cobre atrasos e cancelamentos; as regras incluem alimentação após duas horas e hospedagem quando a espera exige pernoite."
+  }
+]

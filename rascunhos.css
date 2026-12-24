@@ -1,0 +1,12 @@
+#drafts { display: grid; gap: 24px; }
+#drafts form { display: grid; gap: 12px; max-width: 850px; border-bottom: 1px solid var(--rule); padding-bottom: 24px; }
+#drafts label { display: grid; gap: 4px; font: 15px/1.4 var(--sans); }
+#drafts input:not([type="checkbox"]), #drafts textarea, #drafts select {
+  width: 100%; padding: 10px; border: 1px solid var(--rule); background: white; color: var(--ink); font: 16px/1.4 var(--sans);
+}
+#drafts fieldset label { display: inline-flex; align-items: center; padding: 6px; gap: 6px; }
+#drafts .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+#drafts button { padding: 10px 16px; cursor: pointer; font: bold 15px var(--sans); }
+#drafts h2 { font-size: 28px; }
+#drafts .warning, #briefs { font: 14px/1.5 var(--sans); color: var(--muted); }
+#briefs:not(:empty) { border-top: 1px solid var(--rule); margin: 20px 0; padding-top: 12px; }

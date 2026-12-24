@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seu Capital — Mercado</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="edition"><span id="date"></span><span>Edição do mercado</span></div>
+    <a class="brand" href="#inicio">Seu Capital</a>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#brasil">Brasil</a>
+      <a href="#mundo">Mundo</a>
+      <a href="#economia">Economia</a>
+      <a href="#acoes">Ações</a>
+      <a href="#renda-fixa">Renda fixa</a>
+      <a href="#cripto">Cripto</a>
+      <a href="#empresas">Empresas</a>
+      <a href="#para-voce">Para você</a>
+    </nav>
+  </header>
+  <main>
+    <h1 id="heading" class="page-heading">Edição do mercado</h1>
+    <p class="intro" id="intro" hidden></p>
+    <section id="preferences" hidden aria-labelledby="preferences-title">
+      <h2 id="preferences-title">Seus temas</h2>
+      <fieldset id="topics"><legend>Selecione os assuntos que acompanha</legend></fieldset>
+      <p id="saved" role="status"></p>
+    </section>
+    <div id="news" aria-label="Notícias selecionadas"></div>
+    <p id="empty" hidden>Sem notícias para esta seleção. Escolha outros temas para continuar.</p>
+    <section class="invite" id="invite">
+      <h2>Quer acompanhar seus temas?</h2>
+      <p>Escolha os assuntos que interessam a você.</p>
+      <a href="#para-voce">Personalizar leitura →</a>
+    </section>
+  </main>
+  <footer>Seu Capital · Protótipo editorial</footer>
+  <script type="module" src="./src/app.mjs"></script>
+</body>
+</html>

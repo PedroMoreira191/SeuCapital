@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curadoria Local — Seu Capital</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./curadoria.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="edition"><span>Uso exclusivo local</span><span>Fila de curadoria RSS</span></div>
+    <a class="brand" href="./index.html">Seu Capital</a>
+    <nav aria-label="Navegação da curadoria">
+      <a href="./index.html">Ver edição</a>
+      <a href="./curadoria.html" aria-current="page">Curadoria</a>
+      <a href="./rascunhos.html">Rascunhos</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="notice">Ambiente local · suas escolhas ficam salvas para a próxima etapa editorial</p>
+    <h1>Curadoria da edição</h1>
+    <p class="intro">Revise as sugestões e salve as notícias que deseja incluir. O resumo editorial será preparado depois.</p>
+
+    <section class="toolbar" aria-label="Controles da curadoria">
+      <div class="filters">
+        <label>
+          Fonte
+          <select id="source-filter">
+            <option value="">Todas</option>
+          </select>
+        </label>
+        <label class="checkbox-inline">
+          <input type="checkbox" id="hide-existing" checked>
+          Ocultar já incluídas na edição
+        </label>
+      </div>
+      <div class="actions">
+        <button type="button" id="suggest-button">Selecionar sugestões</button>
+        <span id="selection-count" class="meta">0 selecionadas</span>
+        <button type="button" id="save-button">Salvar minhas escolhas</button>
+        <button type="button" id="prepare-button">Preparar escolhas salvas</button>
+      </div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <section id="queue" aria-label="Fila de notícias RSS"></section>
+    <p id="queue-empty" hidden>Nenhuma notícia disponível para os filtros atuais.</p>
+  </main>
+
+  <footer>Seu Capital · Curadoria local</footer>
+  <script type="module" src="./src/curadoria.mjs"></script>
+</body>
+</html>

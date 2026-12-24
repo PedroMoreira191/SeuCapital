@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rascunhos — Seu Capital</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./rascunhos.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="edition"><span>Uso local</span><span>Revisão editorial</span></div>
+    <a class="brand" href="./index.html">Seu Capital</a>
+    <nav aria-label="Navegação">
+      <a href="./index.html">Edição</a>
+      <a href="./curadoria.html">Curadoria</a>
+      <a href="./rascunhos.html" aria-current="page">Rascunhos</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Rascunhos editoriais</h1>
+    <p class="intro">Confira os fatos na fonte antes de aprovar. A aprovação adiciona a notícia à edição local.</p>
+    <p id="draft-status" role="status" aria-live="polite"></p>
+    <section id="briefs"></section>
+    <section id="drafts" aria-label="Rascunhos para revisão"></section>
+  </main>
+  <footer>Seu Capital · Revisão local</footer>
+  <script type="module" src="./src/rascunhos.mjs"></script>
+</body>
+</html>

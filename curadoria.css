@@ -1,0 +1,130 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+.filters,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  font: 15px/1.4 var(--sans);
+}
+
+.filters select,
+.curation-form input[type="text"],
+.curation-form textarea,
+.curation-form select {
+  font: 15px/1.45 var(--sans);
+  padding: 8px 10px;
+  border: 1px solid var(--rule);
+  background: #fff;
+  color: var(--ink);
+}
+
+.filters select {
+  margin-left: 6px;
+}
+
+.checkbox-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+button {
+  font: bold 14px/1.4 var(--sans);
+  padding: 10px 18px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.status {
+  margin: 16px 0;
+  font: 15px/1.5 var(--sans);
+  min-height: 1.5em;
+}
+
+.status[data-tone="error"] {
+  color: #8b1e1e;
+}
+
+.queue-item {
+  display: grid;
+  gap: 10px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--rule);
+  max-width: 880px;
+}
+
+.queue-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--rule);
+  font: 12px/1.4 var(--sans);
+  color: var(--muted);
+}
+
+.select-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: bold 14px/1.4 var(--sans);
+  cursor: pointer;
+}
+
+.curation-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+  padding: 16px;
+  border: 1px solid var(--rule);
+  background: #f3f1ec;
+}
+
+.curation-form label.field {
+  display: grid;
+  gap: 4px;
+  font: bold 14px/1.4 var(--sans);
+}
+
+.curation-form fieldset {
+  margin: 0;
+  padding: 8px 12px;
+  background: #fff;
+}
+
+.curation-form legend {
+  font: bold 14px/1.4 var(--sans);
+  padding: 0 4px;
+}
+
+.curation-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: end;
+}

@@ -1,0 +1,11 @@
+
+# Referências e rascunhos locais de revisão
+data/editorial-briefs.json
+data/editorial-output.json
+data/editorial-drafts.json
+data/*.json.tmp
+data/editorial-verified.json
+data/pending.json
+data/rss.json
+dist/
+.DS_Store

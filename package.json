@@ -1,0 +1,16 @@
+{
+  "name": "seu-capital",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "collect:rss": "node src/collect-rss.mjs",
+    "review:editorial": "node scripts/review-editorial.mjs",
+    "prepare:briefs": "node scripts/editorial-workflow.mjs briefs",
+    "generate:drafts": "node scripts/editorial-workflow.mjs generate",
+    "import:drafts": "node scripts/editorial-workflow.mjs import",
+    "demo:drafts": "node scripts/demo-editorial.mjs"
+  }
+}
