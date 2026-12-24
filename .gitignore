@@ -5,6 +5,7 @@ data/editorial-output.json
 data/editorial-drafts.json
 data/*.json.tmp
 data/editorial-verified.json
+data/editorial-feedback.json
 data/pending.json
 data/rss.json
 dist/
