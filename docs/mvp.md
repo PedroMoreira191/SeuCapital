@@ -22,7 +22,9 @@ Priorizar impacto, atualidade, confiabilidade e relevância. Agrupar coberturas 
 
 ## Fontes
 
-Considerar InfoMoney, Money Times, Investing.com, Forbes Brasil, B3, Valor, CNBC, MarketWatch, WSJ e FT. G1, UOL e outros veículos podem complementar a cobertura. Consultar também fontes oficiais como Banco Central, CVM e IBGE.
+Feeds integrados ao coletor local: InfoMoney, Money Times, Agência Brasil (Economia), Banco Central (notícias), CVM (decisões e legislação), Forbes Brasil e Investing.com (geral e cripto). A seleção editorial continua manual.
+
+Fontes ainda em avaliação: IBGE, B3, Valor, CNBC, MarketWatch, WSJ, FT, G1, UOL e outros veículos. A inclusão depende de feed utilizável, aderência aos temas e condições de uso.
 
 Verificar as condições de uso de cada fonte antes de integrar feeds ou publicar conteúdo. Usar resumos próprios de fatos verificados e links para os originais. Textos e imagens de terceiros exigem atenção às permissões.
 
