@@ -7,6 +7,7 @@ let rssItems = [];
 let existingUrls = new Set();
 let suggestionsInitialized = false;
 const drafts = new Map();
+const SAVED_SELECTION_MAX_AGE_MS = 48 * 60 * 60 * 1000;
 
 function formatDate(iso) {
   if (!iso) return 'Data indisponível';
@@ -49,17 +50,20 @@ function updateSelectionSummary() {
     : `${selectedCount} selecionadas`;
 }
 
-function renderQueue() {
+function getVisibleItems() {
   const sourceFilter = element('source-filter').value;
   const hideExisting = element('hide-existing').checked;
-  const queue = element('queue');
-  queue.replaceChildren();
-
-  const visible = rssItems.filter(item => {
+  return rssItems.filter(item => {
     if (sourceFilter && item.source !== sourceFilter) return false;
     if (hideExisting && existingUrls.has(normalizeLink(item.link))) return false;
     return true;
   });
+}
+
+function renderQueue() {
+  const queue = element('queue');
+  queue.replaceChildren();
+  const visible = getVisibleItems();
 
   element('queue-empty').hidden = visible.length > 0;
 
@@ -125,6 +129,15 @@ function renderQueue() {
   updateSelectionSummary();
 }
 
+function setVisibleSelection(selected) {
+  const available = getVisibleItems().filter(item => !existingUrls.has(normalizeLink(item.link)));
+  for (const item of available) getDraft(item).selected = selected;
+  renderQueue();
+  setStatus(selected
+    ? `${available.length} notícia(s) visível(is) marcada(s). Desmarque as que não quer enviar para a edição.`
+    : `${available.length} notícia(s) visível(is) desmarcada(s).`);
+}
+
 function populateSourceFilter(items) {
   const select = element('source-filter');
   const current = select.value;
@@ -145,8 +158,8 @@ function populateSourceFilter(items) {
 
 async function loadData() {
   const [rssRes, newsRes, pendingRes] = await Promise.all([
-    fetch('./data/rss.json'),
-    fetch('./data/news.json'),
+    fetch('./data/rss.json', { cache: 'no-store' }),
+    fetch('./data/news.json', { cache: 'no-store' }),
     fetch('./data/pending.json', { cache: 'no-store' }),
   ]);
   if (!rssRes.ok) throw new Error('Não foi possível ler data/rss.json. Execute npm run collect:rss.');
@@ -157,20 +170,33 @@ async function loadData() {
   rssItems = await rssRes.json();
   const existingNews = await newsRes.json();
   existingUrls = new Set(existingNews.map(item => normalizeLink(item.url || '')));
+  let restoredPendingCount = 0;
+  let skippedPendingCount = 0;
   for (const saved of pending) {
-    if (existingUrls.has(normalizeLink(saved.url))) continue;
+    const publishedAt = Date.parse(saved.publishedAt);
+    if (!Number.isFinite(publishedAt) || publishedAt < Date.now() - SAVED_SELECTION_MAX_AGE_MS) {
+      skippedPendingCount += 1;
+      continue;
+    }
+    if (existingUrls.has(normalizeLink(saved.url))) {
+      skippedPendingCount += 1;
+      continue;
+    }
     let item = rssItems.find(entry => normalizeLink(entry.link) === normalizeLink(saved.url));
     if (!item) {
-      item = { title: saved.title, source: saved.source, link: saved.url, publishedAt: saved.publishedAt };
-      rssItems.push(item);
+      skippedPendingCount += 1;
+      continue;
     }
     Object.assign(getDraft(item), saved, { selected: true });
+    restoredPendingCount += 1;
   }
   populateSourceFilter(rssItems);
   if (!suggestionsInitialized) {
-    setStatus(pending.length
-      ? 'Escolhas salvas carregadas. Você pode alterá-las e salvar novamente.'
-      : 'Selecione notícias ou use o botão de sugestões.');
+    setStatus(skippedPendingCount
+      ? `${skippedPendingCount} escolha(s) antiga(s) ou fora dos feeds atuais ficaram fora da fila. ${restoredPendingCount ? `${restoredPendingCount} escolha(s) recente(s) foram carregadas. ` : ''}Ao salvar, a fila antiga será substituída pelas escolhas atuais.`
+      : restoredPendingCount
+        ? 'Escolhas recentes carregadas. Você pode alterá-las e salvar novamente.'
+        : 'Marque as notícias atuais e desmarque as que não quer enviar para a edição.');
     suggestionsInitialized = true;
   }
   renderQueue();
@@ -200,6 +226,8 @@ element('suggest-button').addEventListener('click', () => {
   renderQueue();
 });
 
+element('select-all-button').addEventListener('click', () => setVisibleSelection(true));
+element('clear-visible-button').addEventListener('click', () => setVisibleSelection(false));
 element('source-filter').addEventListener('change', renderQueue);
 element('hide-existing').addEventListener('change', renderQueue);
 
