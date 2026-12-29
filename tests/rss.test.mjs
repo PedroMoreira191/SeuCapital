@@ -5,11 +5,61 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { main as collectMain } from '../src/collect-rss.mjs';
 import {
+  DEFAULT_SOURCES,
   collectRss,
   deduplicateItems,
   normalizeLink,
   parseRssFeed,
 } from '../src/rss.mjs';
+
+test('DEFAULT_SOURCES contém os seis feeds adicionais aprovados', () => {
+  assert.deepEqual(
+    DEFAULT_SOURCES.slice(3).map(({ name, url }) => [name, url]),
+    [
+      ['Banco Central — Notícias', 'https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias'],
+      ['CVM — Decisões', 'https://conteudo.cvm.gov.br/cvm_institucional/feed/decisoes.xml'],
+      ['CVM — Legislação', 'https://conteudo.cvm.gov.br/cvm_institucional/feed/legislacao.xml'],
+      ['Forbes Brasil', 'https://forbes.com.br/feed/'],
+      ['Investing.com', 'https://br.investing.com/rss/news.rss'],
+      ['Investing.com — Cripto', 'https://br.investing.com/rss/news_301.rss'],
+    ],
+  );
+});
+
+test('parseRssFeed extrai metadados de Atom e ignora o resumo', () => {
+  const xml = `<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+    <title>Banco Central divulga atualização</title>
+    <link href="https://www.bcb.gov.br/noticia/1" />
+    <published>2026-12-24T15:00:00Z</published>
+    <summary>Descrição da publicação que não deve ser copiada.</summary>
+  </entry></feed>`;
+
+  assert.deepEqual(parseRssFeed(xml, 'Banco Central — Notícias'), [{
+    title: 'Banco Central divulga atualização',
+    source: 'Banco Central — Notícias',
+    link: 'https://www.bcb.gov.br/noticia/1',
+    publishedAt: '2026-12-24T15:00:00.000Z',
+  }]);
+});
+
+test('deduplicateItems remove a mesma URL entre feeds Investing.com', () => {
+  const items = [
+    {
+      title: 'Bitcoin passa de US$ 90 mil',
+      source: 'Investing.com',
+      link: 'https://br.investing.com/news/crypto/bitcoin-1?utm_source=rss',
+      publishedAt: '2026-12-24T15:00:00.000Z',
+    },
+    {
+      title: 'Bitcoin passa de US$ 90 mil',
+      source: 'Investing.com — Cripto',
+      link: 'https://br.investing.com/news/crypto/bitcoin-1',
+      publishedAt: '2026-12-24T15:00:00.000Z',
+    },
+  ];
+
+  assert.deepEqual(deduplicateItems(items), [items[0]]);
+});
 
 test('parseRssFeed extrai apenas título, fonte, link e data em ISO', () => {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

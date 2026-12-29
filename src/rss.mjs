@@ -11,6 +11,30 @@ export const DEFAULT_SOURCES = [
     name: 'Agência Brasil',
     url: 'https://agenciabrasil.ebc.com.br/rss/economia/feed.xml',
   },
+  {
+    name: 'Banco Central — Notícias',
+    url: 'https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias',
+  },
+  {
+    name: 'CVM — Decisões',
+    url: 'https://conteudo.cvm.gov.br/cvm_institucional/feed/decisoes.xml',
+  },
+  {
+    name: 'CVM — Legislação',
+    url: 'https://conteudo.cvm.gov.br/cvm_institucional/feed/legislacao.xml',
+  },
+  {
+    name: 'Forbes Brasil',
+    url: 'https://forbes.com.br/feed/',
+  },
+  {
+    name: 'Investing.com',
+    url: 'https://br.investing.com/rss/news.rss',
+  },
+  {
+    name: 'Investing.com — Cripto',
+    url: 'https://br.investing.com/rss/news_301.rss',
+  },
 ];
 
 const NAMED_ENTITIES = {

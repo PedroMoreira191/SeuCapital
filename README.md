@@ -21,13 +21,13 @@ Execute `npm test` para verificar a seleção de notícias e o coletor RSS. Não
 
 ## Coletor RSS local
 
-Para coletar manchetes recentes de InfoMoney, Money Times e Agência Brasil (Economia) sem copiar textos completos nem alterar a edição editorial em `data/news.json`, execute:
+Para atualizar a fila local de manchetes sem copiar descrições ou matérias completas nem alterar a edição em `data/news.json`, execute:
 
 ```sh
 npm run collect:rss
 ```
 
-O comando gera `data/rss.json` com `title`, `source`, `link` e `publishedAt`, removendo duplicatas e ordenando das mais recentes para as mais antigas. Nenhuma notícia é publicada automaticamente.
+O coletor acompanha InfoMoney, Money Times, Agência Brasil (Economia), Banco Central (notícias), CVM (decisões e legislação), Forbes Brasil e Investing.com (geral e cripto). Ele grava somente `title`, `source`, `link` e `publishedAt`, remove duplicatas e ordena das mais recentes para as mais antigas. A coleta preenche `data/rss.json`; as notícias só entram na edição depois da seleção e revisão editorial local.
 
 ## Curadoria local
 
