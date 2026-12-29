@@ -1834,5 +1834,897 @@
     "publishedAt": "2026-11-03T18:59:43.000Z",
     "relevance": 4,
     "region": "brasil"
+  },
+  {
+    "id": "brasil-inicia-processo-para-acionar-lei-da-recip",
+    "title": "Brasil inicia processo para acionar Lei da Reciprocidade contra UE",
+    "summary": "Os ministérios das Relações Exteriores e da Agricultura pediram a abertura do processo contra a União Europeia. O governo contesta restrições europeias a produtos brasileiros; a medida ainda passa por análise interministerial.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T22:58:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "reciprocidade-ue-20261229"
+  },
+  {
+    "id": "brasil-inicia-processo-para-acionar-lei-da-recip-2",
+    "title": "Brasil inicia processo para acionar Lei da Reciprocidade contra UE",
+    "summary": "Os ministérios das Relações Exteriores e da Agricultura pediram a abertura do processo contra a União Europeia. O governo contesta restrições europeias a produtos brasileiros; a medida ainda passa por análise interministerial.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/brasil-inicia-procedimentos-para-usar-lei-de-reciprocidade-contra-uniao-europeia/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T20:52:40.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "reciprocidade-ue-20261229"
+  },
+  {
+    "id": "rossano-maranhao-e-indicado-para-presidir-o-banc",
+    "title": "Rossano Maranhão é indicado para presidir o Banco do Brasil",
+    "summary": "O presidente Lula indicou Rossano Maranhão para substituir Tarciana Medeiros no comando do BB. A posse depende da análise dos órgãos de governança e de decreto; as ações do banco fecharam em alta de 2,5% após o anúncio.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/posse-de-maranhao-no-bb-depende-de-rito-de-governanca-que-preve-analise-e-decreto-de-nomeacao/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T22:43:25.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "bb-rossano-20261229"
+  },
+  {
+    "id": "rossano-maranhao-e-indicado-para-presidir-o-banc-2",
+    "title": "Rossano Maranhão é indicado para presidir o Banco do Brasil",
+    "summary": "O presidente Lula indicou Rossano Maranhão para substituir Tarciana Medeiros no comando do BB. A posse depende da análise dos órgãos de governança e de decreto; as ações do banco fecharam em alta de 2,5% após o anúncio.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/politica/posse-de-maranhao-no-bb-depende-de-rito-que-preve-analise-e-decreto-de-nomeacao/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T22:25:53.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "bb-rossano-20261229"
+  },
+  {
+    "id": "rossano-maranhao-e-indicado-para-presidir-o-banc-3",
+    "title": "Rossano Maranhão é indicado para presidir o Banco do Brasil",
+    "summary": "O presidente Lula indicou Rossano Maranhão para substituir Tarciana Medeiros no comando do BB. A posse depende da análise dos órgãos de governança e de decreto; as ações do banco fecharam em alta de 2,5% após o anúncio.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T22:01:18.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "bb-rossano-20261229"
+  },
+  {
+    "id": "rossano-maranhao-e-indicado-para-presidir-o-banc-4",
+    "title": "Rossano Maranhão é indicado para presidir o Banco do Brasil",
+    "summary": "O presidente Lula indicou Rossano Maranhão para substituir Tarciana Medeiros no comando do BB. A posse depende da análise dos órgãos de governança e de decreto; as ações do banco fecharam em alta de 2,5% após o anúncio.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/lula-confirma-rossano-maranhao-na-presidencia-do-banco-do-brasil/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T20:33:44.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "bb-rossano-20261229"
+  },
+  {
+    "id": "rossano-maranhao-e-indicado-para-presidir-o-banc-5",
+    "title": "Rossano Maranhão é indicado para presidir o Banco do Brasil",
+    "summary": "O presidente Lula indicou Rossano Maranhão para substituir Tarciana Medeiros no comando do BB. A posse depende da análise dos órgãos de governança e de decreto; as ações do banco fecharam em alta de 2,5% após o anúncio.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T19:56:00.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "bb-rossano-20261229"
+  },
+  {
+    "id": "rossano-maranhao-e-indicado-para-presidir-o-banc-6",
+    "title": "Rossano Maranhão é indicado para presidir o Banco do Brasil",
+    "summary": "O presidente Lula indicou Rossano Maranhão para substituir Tarciana Medeiros no comando do BB. A posse depende da análise dos órgãos de governança e de decreto; as ações do banco fecharam em alta de 2,5% após o anúncio.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/lula-troca-ceo-do-banco-do-brasil-bbas3-rossano-maranhao-tera-missao-indigesta-saiba-o-que-esta-em-jogo-miql/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T18:59:10.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "bb-rossano-20261229"
+  },
+  {
+    "id": "acoes-do-magalu-caem-apos-empresa-negar-conversa",
+    "title": "Ações do Magalu caem após empresa negar conversa com JD.com",
+    "summary": "O Magazine Luiza negou negociações para vender uma participação à JD.com. As ações chegaram a cair mais de 19%; o JPMorgan avaliou que a alta anterior poderia se desfazer e manteve no radar uma possível captação de capital.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T22:17:24.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "magalu-jd-20261229"
+  },
+  {
+    "id": "acoes-do-magalu-caem-apos-empresa-negar-conversa-2",
+    "title": "Ações do Magalu caem após empresa negar conversa com JD.com",
+    "summary": "O Magazine Luiza negou negociações para vender uma participação à JD.com. As ações chegaram a cair mais de 19%; o JPMorgan avaliou que a alta anterior poderia se desfazer e manteve no radar uma possível captação de capital.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/magazine-luiza-mglu3-despenca-mais-de-10-apos-negar-negociacoes-com-a-jd-com/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T17:03:24.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "magalu-jd-20261229"
+  },
+  {
+    "id": "tecnologia-e-juros-pressionam-bolsas-dos-eua",
+    "title": "Tecnologia e juros pressionam bolsas dos EUA",
+    "summary": "As bolsas americanas fecharam em queda, com ações de tecnologia entre as perdas. Investidores acompanharam os rendimentos dos títulos do Tesouro e a proposta de restringir o acesso da China a chips avançados.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-vermelho-com-pressao-do-setor-de-tecnologia-davs/",
+    "topics": [
+      "acoes",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T22:10:18.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "wall-street-tech-20261229"
+  },
+  {
+    "id": "tecnologia-e-juros-pressionam-bolsas-dos-eua-2",
+    "title": "Tecnologia e juros pressionam bolsas dos EUA",
+    "summary": "As bolsas americanas fecharam em queda, com ações de tecnologia entre as perdas. Investidores acompanharam os rendimentos dos títulos do Tesouro e a proposta de restringir o acesso da China a chips avançados.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/acoes-nos-eua-fecham-em-baixa-com-ia-e-alta-dos-rendimentos-gerando-cautela/",
+    "topics": [
+      "acoes",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T21:58:04.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "wall-street-tech-20261229"
+  },
+  {
+    "id": "tecnologia-e-juros-pressionam-bolsas-dos-eua-3",
+    "title": "Tecnologia e juros pressionam bolsas dos EUA",
+    "summary": "As bolsas americanas fecharam em queda, com ações de tecnologia entre as perdas. Investidores acompanharam os rendimentos dos títulos do Tesouro e a proposta de restringir o acesso da China a chips avançados.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/wall-street-recua-com-preocupacoes-sobre-projeto-de-lei-da-china-e-ataques-a-cuba/",
+    "topics": [
+      "acoes",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-28T16:28:02.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "wall-street-tech-20261229"
+  },
+  {
+    "id": "ibovespa-sobe-com-petrobras-e-banco-do-brasil",
+    "title": "Ibovespa sobe com Petrobras e Banco do Brasil",
+    "summary": "O Ibovespa avançou 0,82%, aos 168.361 pontos, em uma sessão de volume reduzido. Petrobras e Banco do Brasil ajudaram o índice, que se descolou da queda em Wall Street.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/",
+    "topics": [
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T21:47:06.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "ibovespa-20261229"
+  },
+  {
+    "id": "ibovespa-sobe-com-petrobras-e-banco-do-brasil-2",
+    "title": "Ibovespa sobe com Petrobras e Banco do Brasil",
+    "summary": "O Ibovespa avançou 0,82%, aos 168.361 pontos, em uma sessão de volume reduzido. Petrobras e Banco do Brasil ajudaram o índice, que se descolou da queda em Wall Street.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
+    "topics": [
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T21:35:56.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "ibovespa-20261229"
+  },
+  {
+    "id": "ibovespa-sobe-com-petrobras-e-banco-do-brasil-3",
+    "title": "Ibovespa sobe com Petrobras e Banco do Brasil",
+    "summary": "O Ibovespa avançou 0,82%, aos 168.361 pontos, em uma sessão de volume reduzido. Petrobras e Banco do Brasil ajudaram o índice, que se descolou da queda em Wall Street.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-impulsionado-por-petrobras-e-banco-do-brasil-dolar-recua/",
+    "topics": [
+      "acoes"
+    ],
+    "publishedAt": "2026-12-29T21:21:03.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "ibovespa-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Investing.com",
+    "url": "https://br.investing.com/news/world-news/exclusivotrump-recebeu-informacoes-da-inteligencia-israelense-que-apontavam-ameaca-de-drones-por-parte-de-cuba-dizem-fontes-2162507",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-30T01:49:23.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-2",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mundo/cuba-endurece-repressao-apos-ataque-dos-eua-dizem-grupos-de-direitos-humanos/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T21:52:56.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-3",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/secretario-geral-da-onu-condena-ataques-dos-eua-a-cuba-e-pede-moderacao/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T18:39:35.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-4",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/cuba-x-eua-tudo-o-que-se-sabe-da-reuniao-do-conselho-de-seguranca-da-onu-ate-agora-mlem/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T18:11:30.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-5",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/secretario-geral-da-onu-pede-moderacao-em-reuniao-do-conselho-de-seguranca-sobre-cuba/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T15:51:06.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-6",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/trump-classifica-cuba-como-ameaca-direta-aos-eua-apos-ataques-a-havana/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-28T18:15:39.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-7",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/trump-diz-que-cuba-tem-sido-uma-base-para-potencias-estrangeiras-ameacarem-os-eua/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-28T16:45:07.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-8",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/chefe-da-onu-condena-ataques-dos-eua-a-cuba-e-pede-reducao-das-tensoes/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-28T16:29:58.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-9",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/rubio-diz-que-e-intoleravel-que-cuba-possua-armas-ofensivas/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-28T16:26:51.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "ataques-dos-eua-a-cuba-elevam-tensao-diplomatica-10",
+    "title": "Ataques dos EUA a Cuba elevam tensão diplomática",
+    "summary": "A Reuters relatou ataques americanos a instalações militares em Havana em 28 de dezembro. O governo cubano rejeitou a justificativa de Washington, enquanto António Guterres pediu diálogo e respeito ao direito internacional; Havana anunciou o rompimento das relações diplomáticas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/geral/2026/12/cuba-rompe-relacoes-diplomaticas-com-os-eua-apos-ataque-a-havana/",
+    "topics": [
+      "exterior",
+      "economia"
+    ],
+    "publishedAt": "2026-12-28T16:09:02.000Z",
+    "relevance": 5,
+    "region": "exterior",
+    "storyGroup": "crise-eua-cuba-20261229"
+  },
+  {
+    "id": "acoes-ligadas-a-cuba-sobem-apos-ataques-dos-eua",
+    "title": "Ações ligadas a Cuba sobem após ataques dos EUA",
+    "summary": "Papéis da mineradora Sherritt e das empresas Antilles Gold e Melbana Energy avançaram após os ataques americanos à ilha. Investidores passaram a avaliar possíveis mudanças nas relações entre Washington e Havana e seus efeitos sobre negócios locais.",
+    "source": "InfoMoney",
+    "url": "https://www.infomoney.com.br/mercados/acoes-de-empresas-de-commodities-ligadas-a-cuba-disparam-apos-ataque-dos-eua/",
+    "topics": [
+      "acoes",
+      "exterior",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T21:43:59.000Z",
+    "relevance": 3,
+    "region": "exterior",
+    "storyGroup": "acoes-cuba-20261229"
+  },
+  {
+    "id": "subsidios-a-combustiveis-somaram-r-52-1-bilhoes",
+    "title": "Subsídios a combustíveis somaram R$ 52,1 bilhões em 2026",
+    "summary": "O Tesouro informou que as subvenções a combustíveis chegaram a R$ 52,1 bilhões até 27 de dezembro e impediram um superávit primário no ano. O governo planeja reduzir a desoneração da gasolina de R$ 0,89 para R$ 0,79 por litro a partir de janeiro.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T20:33:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "subsidios-combustiveis-20261229",
+    "daily": "A redução pode elevar em até R$ 0,10 por litro o custo tributário da gasolina, caso chegue integralmente ao preço pago no posto."
+  },
+  {
+    "id": "subsidios-a-combustiveis-somaram-r-52-1-bilhoes-2",
+    "title": "Subsídios a combustíveis somaram R$ 52,1 bilhões em 2026",
+    "summary": "O Tesouro informou que as subvenções a combustíveis chegaram a R$ 52,1 bilhões até 27 de dezembro e impediram um superávit primário no ano. O governo planeja reduzir a desoneração da gasolina de R$ 0,89 para R$ 0,79 por litro a partir de janeiro.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/governo-lula-planeja-reduzir-subsidio-a-gasolina-a-partir-de-janeiro/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T14:38:36.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "subsidios-combustiveis-20261229",
+    "daily": "A redução pode elevar em até R$ 0,10 por litro o custo tributário da gasolina, caso chegue integralmente ao preço pago no posto."
+  },
+  {
+    "id": "petroleo-fecha-em-queda-de-1-apesar-de-tensao-no",
+    "title": "Petróleo fecha em queda de 1% apesar de tensão no Oriente Médio",
+    "summary": "Os contratos futuros de petróleo recuaram cerca de 1% na terça-feira. O mercado avaliou os riscos geopolíticos e as perspectivas para a oferta global após novos ataques a instalações na região.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/petroleo-fecha-em-queda-com-tensoes-no-oriente-medio-davs/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T20:30:51.000Z",
+    "relevance": 3,
+    "region": "exterior",
+    "storyGroup": "petroleo-20261229"
+  },
+  {
+    "id": "dolar-fecha-quase-estavel-apos-sessao-volatil",
+    "title": "Dólar fecha quase estável após sessão volátil",
+    "summary": "A moeda americana terminou o pregão em queda de 0,03%, depois de oscilar entre ganhos e perdas. O movimento ocorreu em uma sessão de liquidez reduzida no fim do ano.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T20:23:27.000Z",
+    "relevance": 3,
+    "region": "brasil",
+    "storyGroup": "dolar-20261229"
+  },
+  {
+    "id": "deficit-primario-do-governo-central-cai-55-em-no",
+    "title": "Déficit primário do Governo Central cai 55% em novembro",
+    "summary": "O Governo Central registrou déficit primário de R$ 9,06 bilhões em novembro, 55% abaixo do resultado negativo de um ano antes. No acumulado de 2026, o saldo ficou deficitário em R$ 47 bilhões.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/governo-central-registra-deficit-primario-de-r-906-bilhoes-em-novembro/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T19:59:27.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "deficit-governo-202611"
+  },
+  {
+    "id": "deficit-primario-do-governo-central-cai-55-em-no-2",
+    "title": "Déficit primário do Governo Central cai 55% em novembro",
+    "summary": "O Governo Central registrou déficit primário de R$ 9,06 bilhões em novembro, 55% abaixo do resultado negativo de um ano antes. No acumulado de 2026, o saldo ficou deficitário em R$ 47 bilhões.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T19:00:00.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "deficit-governo-202611"
+  },
+  {
+    "id": "ouro-cai-1-com-dolar-mais-forte",
+    "title": "Ouro cai 1% com dólar mais forte",
+    "summary": "O ouro encerrou a sessão em baixa de cerca de 1%, ampliando a perda do dia anterior. A valorização do dólar pesou sobre o metal, enquanto investidores aguardavam a ata do Federal Reserve.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/ouro-fecha-em-queda-com-dolar-forte-e-de-olho-na-ata-do-fed-davs/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T19:29:22.000Z",
+    "relevance": 3,
+    "region": "exterior",
+    "storyGroup": "ouro-20261229"
+  },
+  {
+    "id": "congresso-dos-eua-marca-audiencia-com-executivos",
+    "title": "Congresso dos EUA marca audiência com executivos de inteligência artificial",
+    "summary": "Elon Musk, Sam Altman e outros executivos de empresas de inteligência artificial devem depor em 9 de fevereiro. A audiência tratará da fiscalização do setor e ocorre antes de uma mudança no controle da Câmara.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/musk-e-altman-estao-entre-executivos-de-ia-que-deporao-no-congresso-dos-eua-em-fevereiro/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T19:18:47.000Z",
+    "relevance": 3,
+    "region": "exterior",
+    "storyGroup": "audiencia-ia-eua-202702"
+  },
+  {
+    "id": "congresso-dos-eua-marca-audiencia-com-executivos-2",
+    "title": "Congresso dos EUA marca audiência com executivos de inteligência artificial",
+    "summary": "Elon Musk, Sam Altman e outros executivos de empresas de inteligência artificial devem depor em 9 de fevereiro. A audiência tratará da fiscalização do setor e ocorre antes de uma mudança no controle da Câmara.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/camara-dos-deputados-dos-eua-marca-audiencia-em-fevereiro-com-principais-executivos-de-ia/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T17:20:08.000Z",
+    "relevance": 3,
+    "region": "exterior",
+    "storyGroup": "audiencia-ia-eua-202702"
+  },
+  {
+    "id": "exportacao-brasileira-de-soja-deve-bater-recorde",
+    "title": "Exportação brasileira de soja deve bater recorde em 2026",
+    "summary": "A Anec estima embarques de 113,9 milhões de toneladas de soja neste ano, alta de 4,8% ante 2025. As exportações de farelo devem crescer 11,7%, com apoio da safra e da demanda externa.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/exportacao-de-soja-do-brasil-deve-fechar-2026-com-alta-de-48-farelo-avanca-117-diz-anec/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T19:05:50.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "exportacao-soja-2026"
+  },
+  {
+    "id": "sabesp-capta-mais-r-5-bilhoes-com-debentures",
+    "title": "Sabesp capta mais R$ 5 bilhões com debêntures",
+    "summary": "A Sabesp concluiu uma emissão de debêntures de R$ 5 bilhões. Desde a privatização, em julho de 2024, a companhia já captou mais de R$ 47 bilhões nos mercados nacional e internacional.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/sabesp-sbsp3-conclui-captacao-de-mais-r-5-bilhoes-com-emissao-de-debentures/",
+    "topics": [
+      "renda-fixa",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T18:56:50.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "sabesp-debentures-20261229"
+  },
+  {
+    "id": "csn-busca-emprestimo-de-ate-r-6-bilhoes-ligado-a",
+    "title": "CSN busca empréstimo de até R$ 6 bilhões ligado à venda de unidade de cimento",
+    "summary": "A CSN tenta fechar um financiamento de R$ 5 bilhões a R$ 6 bilhões até quarta-feira, segundo fontes ouvidas pela Reuters. A operação estaria vinculada à venda de sua unidade de cimento.",
+    "source": "Money Times",
+    "url": "https://www.moneytimes.com.br/csn-busca-fechar-emprestimo-de-ate-r6-bi-ligado-a-venda-de-unidade-de-cimento-dizem-fontes-jcav/",
+    "topics": [
+      "empresas",
+      "renda-fixa"
+    ],
+    "publishedAt": "2026-12-29T18:54:04.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "csn-emprestimo-cimento-20261229"
+  },
+  {
+    "id": "empresas-discutem-como-usar-inteligencia-artific",
+    "title": "Empresas discutem como usar inteligência artificial em 2027",
+    "summary": "Uma análise da Forbes reúne estudos sobre adoção de inteligência artificial nas empresas. O material destaca a preparação dos profissionais, o apoio das lideranças e a segurança no uso das ferramentas.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/inteligencia-artificial-em-2027-entenda-as-5-licoes-de-2026-para-as-empresas/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T18:09:31.000Z",
+    "relevance": 2,
+    "region": "exterior",
+    "storyGroup": "ia-empresas-2027"
+  },
+  {
+    "id": "google-diz-que-invasor-copiou-codigo-de-dois-mod",
+    "title": "Google diz que invasor copiou código de dois modelos Gemini",
+    "summary": "O Google afirmou que um invasor acessou um ambiente de testes na nuvem durante o feriado de Natal e copiou código de dois modelos Gemini. Segundo a empresa, o ataque usou uma credencial de funcionário.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/google-diz-que-hacker-roubou-codigo-de-dois-modelos-de-ia-gemini-em-violacao-de-dados/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T17:06:32.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "google-gemini-roubo-20261229"
+  },
+  {
+    "id": "igp-m-sobe-0-43-em-dezembro-e-fecha-2026-em-6-73",
+    "title": "IGP-M sobe 0,43% em dezembro e fecha 2026 em 6,73%",
+    "summary": "O IGP-M avançou 0,43% em dezembro e acumulou alta de 6,73% em 2026. O índice é usado como referência para reajustes de contratos, inclusive aluguéis.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T16:25:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "igpm-202612",
+    "daily": "O IGP-M pode servir de referência na negociação de reajustes de aluguel, conforme o contrato."
+  },
+  {
+    "id": "brasil-exportou-us-255-milhoes-em-produtos-do-ag",
+    "title": "Brasil exportou US$ 255 milhões em produtos do agronegócio para Cuba em 2025",
+    "summary": "Cuba importa cerca de 80% dos alimentos que consome, segundo o Programa Mundial de Alimentos. As exportações brasileiras do agronegócio para a ilha somaram US$ 255 milhões em 2025.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/cuba-depende-de-importacoes-de-alimentos-e-brasil-e-um-dos-principais-fornecedores/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T15:57:02.000Z",
+    "relevance": 3,
+    "region": "brasil",
+    "storyGroup": "cuba-comercio-brasil-2025"
+  },
+  {
+    "id": "tres-bancos-holandeses-limitam-servicos-online-a",
+    "title": "Três bancos holandeses limitam serviços online após ameaças digitais",
+    "summary": "NIBC, Ayvens Bank e outro banco de médio porte restringiram alguns serviços digitais por segurança. As instituições têm cerca de 300 mil clientes cada com contas de poupança na Holanda.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/tres-bancos-holandeses-restringem-servicos-por-ameacas-a-seguranca-digital/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T14:58:04.000Z",
+    "relevance": 3,
+    "region": "exterior",
+    "storyGroup": "bancos-holanda-ciberseguranca-20261229"
+  },
+  {
+    "id": "producao-de-acucar-no-centro-sul-cresce-104-na-p",
+    "title": "Produção de açúcar no Centro-Sul cresce 104% na primeira quinzena de dezembro",
+    "summary": "Usinas produziram 521,7 mil toneladas de açúcar no período, alta de 104,1% sobre um ano antes, mas abaixo da estimativa de analistas. Os contratos futuros na ICE subiram mais de 3% após a divulgação.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/producao-de-acucar-no-centro-sul-sobe-1041-na-1a-quinzena-de-dezembro/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T14:41:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "acucar-centrosul-202612"
+  },
+  {
+    "id": "confianca-dos-servicos-sobe-em-dezembro-mas-fica",
+    "title": "Confiança dos serviços sobe em dezembro, mas fica abaixo de 2025",
+    "summary": "O índice da FGV avançou 3,1 pontos, para 87,4, após recuar em novembro. Mesmo com a melhora mensal, o indicador permaneceu abaixo do nível de dezembro de 2025.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/confianca-do-setor-de-servicos-se-recupera-em-dezembro-mas-segue-abaixo-de-2025/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T14:29:53.000Z",
+    "relevance": 3,
+    "region": "brasil",
+    "storyGroup": "servicos-confianca-202612"
+  },
+  {
+    "id": "desemprego-cai-a-5-e-atinge-minima-da-serie-do-i",
+    "title": "Desemprego cai a 5% e atinge mínima da série do IBGE",
+    "summary": "A taxa de desemprego ficou em 5% nos três meses até novembro, o menor resultado desde o início da série, em 2012. A população ocupada chegou a 103,8 milhões, e o rendimento médio real subiu 2,8% em um ano, para R$ 3.843.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/desemprego-no-brasil-recua-a-5-e-atinge-minima-historica-em-novembro/",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T14:10:47.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "desemprego-202611"
+  },
+  {
+    "id": "desemprego-cai-a-5-e-atinge-minima-da-serie-do-i-2",
+    "title": "Desemprego cai a 5% e atinge mínima da série do IBGE",
+    "summary": "A taxa de desemprego ficou em 5% nos três meses até novembro, o menor resultado desde o início da série, em 2012. A população ocupada chegou a 103,8 milhões, e o rendimento médio real subiu 2,8% em um ano, para R$ 3.843.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-29T13:17:00.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "desemprego-202611"
+  },
+  {
+    "id": "consultoria-reduz-em-2-3-milhoes-de-toneladas-pr",
+    "title": "Consultoria reduz em 2,3 milhões de toneladas projeção para safra de soja",
+    "summary": "A safra brasileira de soja 2026/27 foi estimada em 176,7 milhões de toneladas, abaixo da projeção anterior. A consultoria atribuiu parte do corte à falta de chuva no Matopiba.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/safra-de-soja-2026-27-do-brasil-cai-23-milhoes-de-toneladas-em-nova-projecao/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-29T13:04:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "soja-safra-202627"
+  },
+  {
+    "id": "china-compra-mais-de-700-mil-toneladas-de-soja-d",
+    "title": "China compra mais de 700 mil toneladas de soja dos EUA",
+    "summary": "Operadores disseram que a China comprou mais de 700 mil toneladas de soja americana. Foi uma das primeiras grandes compras desde o encontro de Donald Trump e Xi Jinping, aproximando Pequim de sua meta anual.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-agro/2026/12/china-compra-mais-de-700-mil-toneladas-de-soja-dos-eua-e-se-aproxima-de-meta-anual/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T11:35:00.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "china-soja-eua-20261229"
+  },
+  {
+    "id": "governo-propoe-revisar-r-547-bilhoes-em-benefici",
+    "title": "Governo propõe revisar R$ 547 bilhões em benefícios tributários",
+    "summary": "Um relatório do governo apontou falhas na gestão de incentivos fiscais e divergências entre cadastros administrativos e o Plano Plurianual. A proposta prevê avaliar benefícios que somam R$ 547 bilhões.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-28T22:58:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "tributos-beneficios-20261228"
+  },
+  {
+    "id": "banco-central-exigira-informacao-do-custo-total",
+    "title": "Banco Central exigirá informação do custo total em empréstimos pelo Pix",
+    "summary": "O Banco Central determinou que instituições informem o custo total de operações de crédito iniciadas pelo Pix. As novas regras devem entrar em vigor em 1º de julho de 2027.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-28T21:08:00.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "pix-credito-regras-2027",
+    "daily": "Quem contratar crédito pelo Pix deverá receber informação mais clara sobre o custo total da operação."
+  },
+  {
+    "id": "focus-eleva-projecao-de-inflacao-e-reduz-previsa",
+    "title": "Focus eleva projeção de inflação e reduz previsão de crescimento para 2026",
+    "summary": "No último boletim Focus do ano, economistas elevaram a estimativa de IPCA para 5,21% e reduziram a projeção de crescimento do PIB para 1,67% em 2026.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+    "topics": [
+      "economia"
+    ],
+    "publishedAt": "2026-12-28T18:13:00.000Z",
+    "relevance": 5,
+    "region": "brasil",
+    "storyGroup": "focus-20261229"
+  },
+  {
+    "id": "bancos-reduzem-previsao-de-crescimento-do-credit",
+    "title": "Bancos reduzem previsão de crescimento do crédito em 2027",
+    "summary": "A Febraban cortou a estimativa de expansão da carteira de crédito de 7,1% para 6,9% em 2027. Para 2026, a projeção recuou de 8,5% para 8,3%, segundo a pesquisa da entidade.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/bancos-calculam-previsao-de-credito-para-2027-mostra-pesquisa-da-febraban/",
+    "topics": [
+      "economia",
+      "empresas"
+    ],
+    "publishedAt": "2026-12-28T16:37:21.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "credito-2027-febraban"
+  },
+  {
+    "id": "trump-diz-que-nao-sancionara-projeto-de-restrica",
+    "title": "Trump diz que não sancionará projeto de restrição a chips para a China",
+    "summary": "Donald Trump afirmou que não sancionará o projeto de lei que busca limitar o acesso chinês a chips avançados de inteligência artificial. Parlamentares dos dois partidos preparam propostas para conter o desvio de semicondutores.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/trump-recua-chips-ia-china/",
+    "topics": [
+      "empresas",
+      "exterior",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-28T16:31:57.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "chips-china-trump-20261228"
+  },
+  {
+    "id": "deficit-comercial-dos-eua-bate-recorde-com-alta",
+    "title": "Déficit comercial dos EUA bate recorde com alta das importações ligadas à IA",
+    "summary": "O déficit americano em bens aumentou 8,7% em novembro, para US$ 162,7 bilhões. A alta das importações de equipamentos e materiais de tecnologia acompanhou o investimento em inteligência artificial.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/eua-tem-deficit-comercial-recorde-com-alta-das-importacoes-impulsionadas-pela-ia/",
+    "topics": [
+      "economia",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-28T16:23:53.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "deficit-comercial-eua-202611"
+  },
+  {
+    "id": "google-deepmind-cria-protecoes-contra-uso-do-gem",
+    "title": "Google DeepMind cria proteções contra uso do Gemini para quebrar criptografia",
+    "summary": "O Google DeepMind começou a aplicar salvaguardas em modelos Gemini para reduzir o risco de uso contra sistemas criptográficos. A empresa diz que manterá acesso para profissionais que trabalham na defesa dessas redes.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-tech/2026/12/google-deepmind-cria-barreiras-para-impedir-que-o-gemini-quebre-criptografia/",
+    "topics": [
+      "empresas",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-28T14:47:52.000Z",
+    "relevance": 3,
+    "region": "exterior",
+    "storyGroup": "google-criptografia-20261228"
+  },
+  {
+    "id": "btg-ve-possivel-alta-da-gasolina-pela-petrobras",
+    "title": "BTG vê possível alta da gasolina pela Petrobras em 2026",
+    "summary": "O BTG Pactual avalia que a Petrobras pode elevar o preço da gasolina para cumprir sua meta de preços de 2026. O banco calcula defasagem ante o mercado externo e estima dividend yield de 12,4%; são projeções, não anúncio da estatal.",
+    "source": "Forbes Brasil",
+    "url": "https://forbes.com.br/forbes-money/2026/12/petrobras-alta-preco-gasolina-petr4/",
+    "topics": [
+      "empresas",
+      "acoes"
+    ],
+    "publishedAt": "2026-12-28T14:42:43.000Z",
+    "relevance": 4,
+    "region": "brasil",
+    "storyGroup": "petrobras-gasolina-btg-20261228"
+  },
+  {
+    "id": "bitcoin-fica-abaixo-de-us-49-mil-com-demanda-fra",
+    "title": "Bitcoin fica abaixo de US$ 49 mil com demanda fraca e saídas de ETFs",
+    "summary": "O Bitcoin recuou abaixo de US$ 49 mil enquanto a demanda à vista seguia fraca e fundos negociados em bolsa registravam saídas. A tensão em torno de controles de chips para a China também pesou sobre ativos de risco.",
+    "source": "Investing.com — Cripto",
+    "url": "https://br.investing.com/news/cryptocurrency-news/bitcoin-sobe-acima-de-us-49000-com-recuperacao-das-bolsas-asiaticas-mas-demanda-a-vista-segue-fraca-2162042",
+    "topics": [
+      "cripto",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-29T08:53:50.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "bitcoin-demanda-etf-20261229"
+  },
+  {
+    "id": "bitcoin-fica-abaixo-de-us-49-mil-com-demanda-fra-2",
+    "title": "Bitcoin fica abaixo de US$ 49 mil com demanda fraca e saídas de ETFs",
+    "summary": "O Bitcoin recuou abaixo de US$ 49 mil enquanto a demanda à vista seguia fraca e fundos negociados em bolsa registravam saídas. A tensão em torno de controles de chips para a China também pesou sobre ativos de risco.",
+    "source": "Investing.com — Cripto",
+    "url": "https://br.investing.com/news/cryptocurrency-news/bitcoin-cai-abaixo-de-us-48500-com-restricoes-de-chips-na-china-pesando-sobre-o-apetite-por-risco-2161453",
+    "topics": [
+      "cripto",
+      "exterior"
+    ],
+    "publishedAt": "2026-12-28T09:00:59.000Z",
+    "relevance": 4,
+    "region": "exterior",
+    "storyGroup": "bitcoin-demanda-etf-20261229"
   }
 ]
